@@ -1,0 +1,974 @@
+{{pagebanner|Mena-asia_default_banner.jpg}}
+
+'''Udaipur''' ([[Hindi]]: उदयपुर ''Udaypur'') is the capital of the district of [[Mewar]] in [[Rajasthan]], [[India]]. Udaipur is famous for its lakes, palaces, forts, temples, gardens, and romantic backdrops. It was the setting of many movies, including the 13th James Bond film, ''Octopussy''.
+
+== Understand ==
+
+===History===
+In 1568, the Mughal emperor Akbar captured [[Chittorgarh]], and Udai Singh was forced to flee and establish the city of Udaipur. Udaipur remained the capital of the state of Mewar, which became a princely state of British India in 1818. After India's independence in 1947, Mewar was integrated into the state of Rajasthan.
+
+===Culture===
+People in Udaipur usually prefer wearing bright colored clothes. Colourful festivals and fairs depict the cultural prosperity of Udaipur.
+
+===Climate===
+{{climate chart
+|Udaipur
+|7.6 |24.5 |3.0
+|10.3 |27.9 |1.3
+|15.6 |33.6 |1.7
+|21.1 |37.8 |7.8
+|25.8 |40.2 |11.0
+|26.4 |37.5 |76.8
+|24.9 |32.2 |235.6
+|23.7 |30.5 |205.4
+|22.0 |32.1 |112.1
+|17.8 |33.4 |13.7
+|13.0 |29.8 |5.2
+|8.8 |26.0 |0.8
+
+|float=right
+|clear=right
+| description = Source:[[:w:Udaipur#Climate]]
+}}
+
+Udaipur offers moderate climate all through the year, but the best season to visit the place is from September to March.
+
+'''Winters''' (December to February) offers pleasant climate with a temperature not going beyond 32°C. The pleasing weather is perfect for enjoying holidays and indulging in various tourist activities.
+
+'''Summers''' (mid-March to June) has hot weather with a temperature maximum of 45°C, especially April to June. The hot climate is not preferable for Udaipur tourism activities.
+
+'''Monsoons''' (July to September) offer very little rainfall. The scanty amount of rains in Udaipur makes the place very humid. However, during monsoon, the lush green environs of the place become very attractive. Even the lakes are filled with rain water.
+
+Winter months are comparatively cooler than summer months which make it perfect for holidaying and all types of tourist activities of all ages. Plan your travel or book packages for Udaipur during these months. March offers comfortably hot weather and is ideal for sightseeing and adventures. Summer months are very hot and it's better to avoid visiting during these months. September to November has pleasing climate making it really a good time for sighting and other tourist activities.
+
+===Tourist information ===
+* [http://www.tourism.rajasthan.gov.in/udaipur.html Udaipur Tourist Office]
+
+==Get in==
+
+===By car===
+Udaipur is easily accessible via major roads from every major destination in India including [[Chittorgarh]] (117 km), [[Ahmedabad]] (257 km), [[Jodhpur]] (260 km), [[Ajmer]] (307 km), [[Sawai Madhopur]]/[[Ranthambore]] (638 km),  [[Jaipur]] (421 km), [[Bikaner]] (488 km),  [[Agra]] (638 km), [[Delhi]] (676 km), [[Mumbai]] (725 km), and [[Khajuraho]] (776 km).
+
+===By plane===
+* {{go
+| name=Maharana Pratap Airport | alt={{IATA|UDR}} Dabok Airport | url=http://www.airportsindia.org.in/allAirports/udaipur_airpo_gi.jsp | email=
+| address= | lat=24.617778 | long=73.896111 | directions=25 km northeast of the city centre
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q847412
+| lastedit=2019-11-14
+| content=There are daily flights from [[Delhi]] and [[Mumbai]] on [http://www.airindia.in/ Air India], SpiceJet, and indiGo.
+}}
+
+Taxis between the airport and the city cost ₹650 from the prepaid taxi booth in the airport. Many hotels offer a prearranged pickup for ₹600-800. There are no public buses between the airport and the city.
+
+===By train===
+Udaipur has direct train connections to many major cities in India including [[Chittorgarh]] (6-7 per day, 2 hours. ₹140), [[Ahmedabad]] (daily, 10 hours, ₹200), [[Ajmer]] (4 per day, 5 hours. ₹135-680), [[Sawai Madhopur]] (daily, 7 hours, ₹270-1,625), [[Jaipur]] (3 per day, 7 hours, ₹170-855), [[Agra]] (daily, 13 hours, ₹360-2,355), [[Delhi]] (2 per day, 12 hours. ₹390-1,440), [[Mumbai]] (every other day, 17 hours, ₹475-1,785), and [[Khajuraho]] (daily, 21 hours, ₹485-3,245).
+
+===By bus===
+Udaipur is connected by an efficient bus service to most cities in [[Rajasthan]], which sometimes be much faster than the train. Buses operate between Udaipur and [[Mount Abu]] (5 hours, ₹100), [[Agra]] (6 hours, ₹120), [[Ahmedabad]] (6 hours, ₹200), [[Jodhpur]] (8 hours, ₹125), [[Ranakpur]] (3 hours, ₹85), [[Ajmer]] (8 hours, ₹150), [[Jaipur]] (9 hours, ₹200), [[Bikaner]], [[Delhi]] (14 hours, ₹420), and [[Mumbai]] (16 hours, sleeper ₹600 or seat ₹400). RSRTC runs Volvo & other Multiple axle bus services which can be booked through its '''RSRTC Bus Ticket Booking''' mobile app.
+
+==Get around==
+{{mapframe|24.577|73.700|zoom=13}}
+While most of the city can be covered on foot and the narrow alleyways in the old city make any other form of transportation a hassle, a taxi or autorickshaw/tuk-tuk is necessary to reach the Monsoon Palace or the wilderness park. A tuk-tuk will usually cost around ₹50, and should never cost more than ₹100 within the city. App-based cab hailing services like Uber and Ola are becoming increasingly popular since they generally cost lower than the tuk-tuk and require no fare-haggling Also there are many local taxi providers.
+
+==See==
+[[File:Udaipur palace night.jpg|thumb|300px|View of Udaipur City Palace at night]]
+* {{see
+| name=Udaipur City Palace | alt= | url= | email=
+| address=Old City | lat=24.576701 | long=73.683494 | directions=
+| phone=+91 294 241 9021 | tollfree=
+| hours=9:30AM-5:30PM | price=Museum ₹400; grounds ₹30
+| wikidata=Q2723521
+| lastedit=2019-05-28
+| content=A complex of small and big palaces, museums and gardens encompassing a rich blend of Rajasthani, Mughal, Medieval, European and Chinese architecture established in 1559 by Maharana Udai Mirza Singh. One of the most beautiful palatial structures in Rajasthan. It was built by Maharana Uday Singh II, and rises 30 m above Lake Pichola and extends up to 244 m. The palace complex has been built entirely in granite and marble. The interior with its balconies, towers and cupolas exhibits delicate mirror work, marble work, murals, wall paintings, silver work, inlay work and colored glass mosaics. The complex provides a fine view of the lake and the city from its upper terraces. If you don't want to go into the museum and are content to wander the grounds, try the south entrance gate and pay the greatly reduced grounds fee. This is also the gate to go to for boat rides leaving from the palace.
+}}{{Notice|text=Self guided audio tour app: [https://play.google.com/store/apps/details?id=in.eternalmewar.cpm&pcampaignid=web_share CPM Udaipur]}}
+** {{see
+| name=Amar Vilas | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=The uppermost court inside the complex, which is a raised garden. It provides entry to the Badi Mahal. It is a pleasure pavilion built in Mughal style. It has cusped arcades enclosing a square marble tub. 'Amar Vilas' is the highest point of the City palace and has wonderful hanging gardens with fountains, towers and terraces.
+}}
+** {{see
+| name=Badi Mahal | alt=Garden Palace | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Badi Mahal is the exotic central garden palace that is situated on a 27-m-high (89-ft) natural rock formation vis-a-vis the rest of the palace. The rooms on the ground floor appear to be at the level of the fourth floor in view of the height difference to its surrounding buildings.
+}}
+** {{see
+| name=Durbar Hall | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Built in 1909 within the Fatepraksh Palace (now a heritage hotel), the hall was used by the royal ladies to observe the court proceedings. This hall has a luxuriant interior with some unusually large chandeliers. Weapons of the maharanas and also some of their unique portraits are also depicted here.
+}}
+** {{see
+| name=Fatehprakash Palace | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Now run as luxury hotel and inaccessible to public viewing has a crystal gallery that consists of crystal chairs, dressing tables, sofas, tables, chairs and beds, crockery, table fountains which were never used. There is also a unique jewel-studded carpet here.
+}}
+** {{see
+| name=Jagdish Temple | alt= | url= | email=
+| address= | lat=24.579722 | long=73.683611 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q6122350
+| content=Located 150 m north of the palace in Indo-Aryan architectural style, the temple is dedicated to Lord Vishnu. The temple walls and the shikara or tower are decorated with carvings of Vishnu, scenes from Lord Krishna’s life and figurines of nymphs or apsaras. The street square, where the temple is located, is also known as Jagdish Chowk from where several roads radiate in different directions.
+}}
+** {{see
+| name=Krishna Vilas | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree=
+| hours= | price=
+| content=Another chamber in Fatehprakash Palace with rich collection of miniature paintings that portray royal processions, festivals and games of the Maharanas. However, there is tragic story linked to this wing of the City Palace. In the 19th century, a royal princess was unable to choose from two suitors seeking her hand in marriage, one from the royal family of Jaipur and another from Jodhpur, and hence in a state of dilemma, she poisoned herself to death.
+}}
+** {{see
+| name=Manak Mahal | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Approach from the Manak Chowk, the palace has a raised alcove inlaid completely in mirror glass. One of the prominent emblems of Sun is depicted on the façade of the Manak Chowk, which can also be seen from the outermost court.
+}}
+** {{see
+| name=Mor Chowk | alt=Peacock Square | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=A pillared hall with glass and mirror mosaic decorations is integral to the inner courts of the palace. The elaborate design of this chamber consists of three peacocks (representing the three seasons of summer, winter and monsoon) modeled in high relief and faced with coloured glass mosaic, built into successive niches in the wall area or jharoka. These were built during Maharana Sajjan Singh’s reign, 200 years after the palace was established. The peacocks have been crafted with 5000 pieces of glass, which shine in green, gold and blue colours. In an adjoining chamber, called the Kanch-ki-Burj, mosaic of mirrors adorn the walls. The Badi Charur Chowk within this chowk is a smaller court for private use. Its screen wall has painted and inlaid compositions depicting European men and Indian women.
+}}
+** {{see
+| name=Rang Bhawan | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=The palace that used to contain royal treasure. There are temples of Lord Krishna, Meerabai and Shiva, located here.
+}}
+** {{see
+| name=Sheesh Mahal | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=The palace of mirrors and glasses was built in 1716. A shrine of Dhuni Mata is also located in the complex. This location is considered as the oldest part of the Palace, where a sage spent his entire life meditating.
+}}
+** {{see
+| name=Zenana Mahal | alt=Women's Palace | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Proceeding further from the Mor Chowk, in the Zenana Mahal or women’s quarters (now converted into museum) is exquisitely designed alcoves, balconies, coloured windows, tiled walls and floors are seen.
+}}
+
+===Lakes===
+
+* {{see
+| name=Fateh Sagar Lake | alt= | url= | email=
+| address= | lat=24.6 | long=73.67 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q5437400
+| content=An artificial lake constructed by Maharana in north of Lake Pichola in 1678 and to the north-west of Udaipur. Within the confines of the Fateh Sagar Lake, there are three small islands.; the largest of these is called the Nehru Park, the second island houses a public park with an impressive water-jet fountain and the third island is the address for the Udaipur Solar Observatory. Every year a festival called the Hariyali Amavasya Mela (Green New Moon Fair) is organized at the lake precincts, in the month of August/September.
+}}
+* {{see
+| name=Pichola Lake | alt= | url= | email=
+| address= | lat=24.572 | long=73.679 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q2723483
+| content=An artificial fresh water lake, created in 1362 AD, named after the submerged Picholi village. The lake’s surroundings and the several islands within the lake have been developed over the centuries, with palaces, marble temples, family mansions, and bathing ghats. The famous Lake Palace (now converted into a heritage hotel) is in the middle of the lake. Two islands, Jag Niwas and Jag Mandir are located within Pichola Lake. Local buses, Tongas, auto-rickshaws and taxis provide the needed transport.
+}}
+
+===Gardens===
+* {{see
+| name=Doodh Talai | alt= | url= | email=
+| address= | lat=24.56843 | long=73.684768 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q23808172
+| content=A rock and fountain garden and the sunset point from which you can enjoy the sunset view in Lake Pichhola and a panoramic view of the old city. Also one can enjoy the Aerial tramway (rope way) which connects one of the Doodh Talai gardens to Karni Mata temple.
+}}
+* {{see
+| name=Gulab Bagh and Zoo | alt=Udairpur Zoo | url= | email=
+| address= | lat=24.571389 | long=73.692778 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q5617187
+| content=A rose garden laid out by Maharaja Sajjan Singh is near the palace on the east side of Lake Pichhola. A library in the garden has a collection of ancient handwritten manuscripts and books. Within the garden, there is a zoo with tigers, leopards, chinkara gazelle, birds, and many wild animals. Children can enjoy the mini train, the track of which covers the main part of the garden and the zoo. All major wild animals are shifted to Sajjangarh Biological Park.
+}}
+* {{see
+| name=Nehru Garden | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This is a park in the middle of Fateh Sager Lake. This park covers about 41 acres (170,000 m²), with flower gardens and a lily pond. It was inaugurated on the birth anniversary of the first Prime Minister of India, Jawaharlal Nehru. The garden overlooks the ancient Moti Mahal of Maharana Pratap and gives a view of the Aravalli hills on three sides.
+}}
+* {{see
+| name=Saheliyon ki Badi | alt= | url= | email=
+| address=Saheli Marg, New Fatehpura, Panchwati | lat=24.602778 | long=73.685278 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q7399592
+| content=Built by Maharana Bhopal Singh. Saheliyon ki Bari means Garden of the Maids. This garden area lies in northern part of the city and has fountains and kiosks, a lotus pool and marble elephants. Each water channel has its distinct sound and the mingling of these sounds complement the ambience of the place. There is also a small museum here. Sahelion Ki Bari' was laid for a group of 48 young women attendants who accompanied a princess to Udaipur as part of her dowry.
+}}
+
+===Museums===
+* {{see
+| name=Bagore-ki-Haveli | alt= | url= | email=
+| address= | lat=24.579669 | long=73.680036 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q4842076
+| content=An old building built right on the waterfront of Lake Pichola at Gangori Ghat. Amir Chand Badwa, the Prime Minister of Mewar, built it in the 18th century and it is now a museum. The palace has over a hundred rooms, with displays of costumes and modern art. The building has a large and exquisite collection of Mewar painting and glassworks.
+}}
+
+===Other attractions===
+[[File:Ahar Cenotaphs.JPG|thumb|250px|Royal cenotaphs in Ahar, near Udaipur]]
+* {{see
+| name=Ahar Cenotaphs | alt= | url= | email=
+| address=Ayad Rd, Ayad, Ganapati Nagar | lat=24.587778 | long=73.719444 | directions=
+| phone= | tollfree=
+| hours=Tue-Sun 9:45AM-5:15PM | price=
+| wikidata=Q4694973
+| content=The Ahar Cenotaphs are a group of royal cenotaphs in Ahar, about 2 km east of Udaipur. The site contains more than 250 cenotaphs of the maharajas of Mewar that were built over approximately 350 years. There are 19 chhatris that commemorate the 19 maharajas who were cremated here.
+}}
+* {{see
+| name=Aapni Dhani | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=A very good place to spend your evening. This place has a small zoo, magic show, puppet show, nat ka tamasha, dance shows and to top it all a nice Rajasthani dinner - unlimited of course. The ticket is about ₹250 per person. The shows start in the evening around 5-6PM.
+}}
+* {{see
+| name=Sukhadia Circle | alt= | url= | email=
+| address= | lat=24.601244 | long=73.69085 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q21484371
+| content=A large roundabout in the city's northern suburb of Panchwati, on the road to Ranakpur and Mt. Abu. The centrepiece of the Circle is a large, three-tiered fountain just over 21 m high, with scalloped dishes surmounted by a wheat-ear motif, representing prosperity. Illuminated at night, it is now a well-known landmark.
+}}
+* {{see
+| name=Udaipur Solar Observatory | alt= | url=http://www.prl.res.in/~uso/ | email=
+| address=Rani Rd | lat=24.604589 | long=73.674189 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=Q2472987
+| content=Located on an island in the Fateh Sagar Lake, the observatory is claimed to be one of the Asia's largest. The observatory was built in the year 1976 by Dr. Arvind Bhatanagar following the model of the Solar Observatory at Big Bear lake in [[Southern California]]. Please note it is not open to the general public. You have to take permission to enter the observatory.
+}}
+
+==Do==
+
+===Cultural shows===
+* {{do
+| name=Dharohar Dance Show @ Bagore-ki-Haveli | alt= | url=https://www.facebook.com/DharoharUdaipur | email=deepakdixit.dharohar@gmail.com
+| address=near Gangaur Ghat | lat= | long= | directions=
+| phone= +91 94141-55904 | tollfree= | fax=
+| hours= | price=Admission: ₹100; camera fee: ₹100
+| content=A 60-minute Rajastani dance and marionette puppet show. Includes live music with local instruments, local folk dancing, and a lady balancing up to 9 stacked pots on her head. A must-see!
+}}
+* {{do
+| name=Puppet Show @ Bharatiya Lok Kala Mandal | alt= | url= | email=
+| address=Saheli Marg, Madhuban | lat= | long= | directions=in the north of the city, 300 m north of Chetak Circle
+| phone= | tollfree= | fax=
+| hours= | price=₹50
+| content=Daily 60-minute puppet show at 6PM. Great for children.
+}}
+* {{do
+| name=Shilpgram | alt= | url=http://www.shilpgram.in/ | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=₹50
+|lastedit=2020-01-21| content=Shilpgram is a rural arts and crafts complex. The fair is organised every year from 21st December to 31st December and hosts plays and dance performances every evening for those 10 days.
+}}
+
+===Outdoor activities and sports===
+
+* {{do
+| name=Art of Bicycle Trips | alt= | url=https://artofbicycletrips.com/destinations/udaipur/ | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree=
+| hours= | price=₹2,000
+| content=Organized bicycle tours in and around Udaipur. The tours combine cycling with Indian art, culture and heritage.
+}}
+* {{do
+| name=Udaipur Ropeway | alt= | url= | email=info@udaipurropeway.com
+| address=Deen Dayal Park | lat= | long= | directions=on the top of hill near Lake Pichola, near Karni Mata Temple
+| phone=+91 294 650 8755 | tollfree=
+| hours=9AM-9PM | price=Adult ₹78; child ₹39
+| content=Spend the evening overlooking the city lights from a high altitude. There is a restaurant on top of the hill with a nice view.
+}}
+* {{do
+| name=Bindaas | alt= | url=https://www.instagram.com/bindaasorg/ | email=bindaasorg16@gmail.com
+| address= | lat= | long= | directions=
+| phone=+91 9928058896 | tollfree=
+| hours= | price=
+| lastedit=2020-01-21
+| content=Bindaas is a group of cyclists that motivates people to cycle and to make their environment greener. These cyclists gather every Sunday at Fathesagar Pal at 6AM and cycle together as a group to make people aware about the health and environmental benefits of cycling. It also provides people an opportunity to meet like-minded people. Becoming a member of the group is free of cost.
+}}
+
+===Horseback riding===
+
+Situated in the middle of the Aravalli Hills, Udaipur offers a fantastic landscape and unrivaled views. Various operators offer horse rides here:
+* {{do
+| name=Princess Trails | alt= | url=http://www.princesstrails.com/ | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Run by an Indo-German couple. They have around 15 very well kept Marwari horses and always some foals and young ones on their farm, approximately 8 km outside Udaipur. They organize trail rides for individual riders and small groups of 2 hours, 4 hours and full day through the tribal villages of the Aravalli foothills and also arrange overnight accommodation in comfortable Swiss tents (with attached bathroom, AC and private terrace) on their farm. Horseback lessons and nature hikes are also arranged and non-riding companions can spend a relaxing morning/afternoon in the garden of their farm with a beautiful Hollywood swing. They offer free pick up from the hotels in town and have a collection of imported riding helmets and half-chaps which they lend out to their riders. A large emphasis is put on the safety of riders and horses! Riders and guests fed up by the noise and pollution of Indian cities can stay overnight in comfortable Swiss tents on the farm and enjoy the quiet and peaceful rural life. Longer horseback safaris with overnight stays in a Safari Camp are also arranged. Also offers jeep safaris.
+}}
+
+===Volunteering===
+* {{do
+| name=Animal Aid Unlimited | alt= | url= | email=
+| address=near Badi TB Hospital, Badi Village, Liyo Ka Gurha | lat= | long= | directions=7 km from the old town
+| phone=+91 99505 31639 | tollfree= | fax=
+| hours= | price=Free, donations encouraged
+| content=350 ownerless animals are given love and nursed back to health by volunteers. Run by an American family who will welcome you any time between 9AM and 5PM. Did you ever scratch a donkey under his chin? Have you ever bottle fed a baby goat? Ever helped a dog who lost her leg learn to walk again? Here's your chance.
+}}
+===Fairs and festivals===
+The city of Udaipur celebrates all the fairs and festivals with equal fervor. The important fairs and festivals that are closely associated with Udaipur are '''Mewar Festival''' and the '''Shilpgram Fair'''. If you want to catch the vigor of these desert people, catch them during their famous fairs and festivals.
+
+*'''Mewar Festival''' - Mewar festival is observed to welcome the arrival of spring season (March/April). The festival is especially meant for women and offers the best time when they dress in their finest clothes and join the celebrations of the fest. To conduct the ceremony, women assemble to dress the images of Isar (Lord Shiva) and Gangaur (Goddess Parvati). After dressing the idols, they carry them in a traditional procession passing through different parts of the city. In the last, the procession makes its move towards the Gangaur Ghat at Pichola Lake. At this point, the images are transported into special boats and immersed in the deep waters of the lake. When this religious part gets over, people engage into various dances, songs and other cultural events revealing the culture of Rajasthan. Mewar festival is concluded with a glittering show of fireworks.
+*'''Shilpgram Crafts Fair''' - Shilpgram Mela is held annually in the west of the city of Udaipur in the month of November/ December. The fair is organized to promote art and craft of Rajasthan. This fair is a perfect destination to try out the hand woven clothes, embroideries, mirror works and handicrafts. The hand woven clothes and camel leather items grab the major attention of visitors in this fair.
+
+==Buy==
+
+Udaipur is particularly famous for its miniature paintings inspired by style of Rajputs and Mughals. You are unlikely to find these items elsewhere in India. These cost as little as ₹100 and make a beautiful gift or keepsake. Items such as handicrafts, pottery, jewelry, wooden toys, antique items and paintings are easily available in the tourist area. Other popular purchases include toys, bewitching puppets, wall hangings, pen stands, cloth lanterns, handmade papers, painted wooden boxes and greeting cards, pottery in both metal and adobe, pots, plates, vessels and containers, brassware, and terracotta sculptures.
+
+Udaipur also has typical bazaars including Hathi Pol, Bada Bazaar, Chetak Circle, Bada Bazaar and Palace Road.
+
+===Markets===
+
+* {{buy
+| name=Vegetable Market | url= | email=
+| address= | lat= | long= | directions=Take a tuk-tuk
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=A traditional market where mostly women vendors sell fresh produce. A fantastically colourful spot for endless eyecatching photographs and people watching. The spice market is also nearby.
+}}
+
+===Stores===
+
+* {{buy
+| name=Bombino Arts | url= | email=
+| address=9 Alok School Road, Sector 11 | lat= | long= | directions=opposite Agrawal Dharamshala
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Famous for handmade granite etching portraits and artwork. You can see the artist working in the store.
+}}
+* {{buy
+| name=Boutique Namaste India | url=http://boutiquenamaste.blogspot.com/ | email=
+| address=67 Ghadiya Devra | lat= | long= | directions=near Hotel Gangaur Palace
+| phone= +91 294 2421940 | tollfree= | fax=
+| hours= | price=
+| content=High quality custom-made suits and clothing.
+}}
+* {{buy
+| name=City Palace Museum Shop | url= | email=
+| address=City Palace | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=A good place to purchase miniature paintings but prices are higher than other shops.
+}}
+* {{buy
+| name=Gothwal Art | url= | email=
+| address=20 Gangour Gatt | lat= | long= | directions=in the centre of the tourist area
+| phone= +91 9680280701 | tollfree= | fax=
+| hours= | price=₹100+
+| content=This simple little art store is run by a lovely artist couple and is your best option for Udaipur-style miniature artwork. The owners are honest people and there is no hassle/pressure, unlike in most other stores. They will also custom frame paintings at a minimal cost, making for classy gifts and souvenirs.
+}}
+* {{buy
+| name=Indune Lifestyle | url=http://www.indune.in/ | email=
+| address=178 Moti Magri | lat= | long= | directions=near UIT Circle
+| phone=+91 294 2412022 | tollfree= | fax=
+| hours= | price=Fair trade
+| content=Sells a wide range of handcrafted gifts, accessories, home décor, artifacts and furniture.
+}}
+* {{buy
+| name=Lord & Tailor | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=Pashmina scarfs: ₹4,000
+| content=Has a large selection of pashmina wool and cashmere wood scarfs and shawls. Prices are higher than you will find elsewhere, but the quality is really good. You can bargain for a better price that what is quoted.
+}}
+* {{buy
+| name=Mangalam: The Women Shopee | url= | email=
+| address=Sukhadia Circle | lat= | long= | directions=Opposite Panchratna complex
+| phone= +91 2942560259 | tollfree= | fax=
+| hours= | price=
+| content=The shop is best for textiles, sarees, handicrafts, dhurries, and similar products.
+}}
+* {{buy | name=Pushpa Furniture | url=http://www.pushpaindiafurniture.com/ | email= | address=NH-8 Bhuwana | lat= | long= | directions=before Sukher Bypass | phone=+91 93525 21265 | tollfree= | fax= | hours= | price= | content=A store that offers a wide variety of products like wooden furniture, antique reproduction, marble handicrafts, silver furniture, meenakari enameled handicraft furniture, inlay product & furniture, marble & stone inlay products, Rajasthan furniture, white metal furniture, glass inlay work and semi-precious stone work.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{buy
+| name=Rajasthali Emporium | url=https://www.facebook.com/RajasthaliEmporium | email=rajasthali@rajasthan.gov.in
+| address=Chetak Circle | lat= | long= | directions=1 km north of the old clock tower
+| phone= +91 294-2429068 | tollfree= | fax=
+| hours= | price=
+| content=The government-operated fixed-price emporium is a good place to gauge handicraft prices.
+}}
+* {{buy
+| name=Rukmani Arts | url=http://www.rukmaniarts.com/ | email=
+| address=NH-8 Bhuwana | lat= | long= | directions=before Sukher Bypass
+| phone=+91 98297 90949 | tollfree= | fax=
+| hours= | price=
+| content=Offers a range of art pieces including marble art, ethnic furniture and gifts and souvenirs.
+}}
+* {{buy
+| name=Sadhna: A Women's Handicraft Enterprise | url=https://www.facebook.com/Sadhnahandicrafts | email=sadhna@sadhna.org
+| address=2 locations in Udaipur | lat= | long= | directions=take a rickshaw to Seva Mandir's NGO Campus, and walk through the large gate with the grate over the threshold
+| phone=+91 2942454655 | tollfree= | fax=
+| hours=Mon-Sat 10AM-6PM | price=
+| content=Browse for hand-stitched garments, homewares, and linens. A purchase here means contributing to the income over 1,000 rural and tribal women who are involved in this enterprise. The aesthetic is very western, so you can feel comfortable wearing the items at home.
+}}
+* {{buy
+| name=Silver Emporium | url= | email=
+| address=Bapu Bazaar | lat= | long= | directions=Main Market
+| phone= +91 294-5103366 | tollfree= | fax=
+| hours= | price=
+| content=Offers traditional and antique jewelry with a gem testing lab for the convenience of customers. Gemologist available at all times.
+}}
+* {{buy
+| name=Smile Merchants | url= | email=
+| address=Bhattiyani Chohatta | lat= | long= | directions=near Jagdish Temple
+| phone=+91 294-2418509 | tollfree= | fax=
+| hours= | price=
+| content=Leather items such as belts, wallets, handbags, laptop bags and accessories, jackets, and luggage.
+}}
+* {{buy | name=Soma Shop | alt= | url=http://www.somashop.com/in/storelocator | email= | address=Lake Palace Road | lat= | long= | directions=Near Hotel Mahendra Prakash | phone=+91 294-2420475 | tollfree= | fax= | hours= | price= | content=An exclusive boutique for block print clothes and other crafts.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+
+===Shopping malls===
+There are 4 malls offering a range of shopping, dining and entertainment.
+
+* {{buy
+| name=Celebration Mall | url=http://www.tcmudaipur.com/ | email=
+| address=Bhuwana NH8 | lat= | long= | directions=5 km from the old city
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Stores include Adidas, Nike, Woodland, Metro, Levis, Wrangler, Flying Machine, United Colors of Benetton, Arrow, Van Husen, Allen Solly, Raymond's, Blackberry, Offbeat, Peter England, W, Mom&me, Gini & Jony, Crossword, Archie's. Others: McDonald's, Subway, Cafe Coffee Day, Jashn-Food Court, PVR Cinemas, 5D Cinema, and Hungama Game Planet.
+}}
+* {{buy
+| name=LakeCity Mall | url=https://www.facebook.com/thelakecitymall | email=
+| address= | lat= | long= | directions=north of the old city
+| phone=+91 96674 66660 | tollfree= | fax=
+| hours=10AM-10PM | price=
+| content=Mix of national and local retailers: Woodland, United Colors of Benetton, Metro, Nike, Levis, Puma, Wrangler, Just I, Mufti, Lotto, Lee & Cat. Others: KFC, Pizza Hut, Moti Mahal Restaurant, INOX Cinemas, Viking Game Zone, and 7D Masti.
+}}
+* {{buy
+| name=R Kay Mall | alt= | url=https://www.facebook.com/RKayMallP | email=
+| address=48, Panchwati | lat= | long= | directions=
+| phone=+91 94140 91836 | tollfree=
+| hours= | price=
+| content=Stores include Zari, Westside, Fab India, United Colors of Benetton, Dollar Store, Lilliput, OMG-Food Court, OMG Game Zone.
+}}
+* {{buy
+| name=Arvana Mall | alt= | url=https://www.facebook.com/Arvanahudaipur/ | email=
+| address=Hathipole Main Rd | lat= | long= | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia= | wikidata=
+| lastedit=
+| content=The latest addition among the malls in the city. With a seemingly modern infrastructure and more upmarket appeal, this mall is an emerging shopping center for the local citizens and tourists visiting the city. Prominent international brand stores are opening up within the mall. It also features stores selling Indian traditional wear, gift shops and a plush food court. Arvana also offers fine dining experience at its rooftop restaurant August Grill: Sky Lounge, which boasts of a strategic view of the city landscape. Arvana has also implemented socially conscious initiatives including opening of Sheros which is a hangout cafe managed by acid attack victims.
+}}
+
+==Eat==
+
+Udaipur is famous for its spicy snacks such as ''mirchi bada'' and ''kachori''. Other common local cuisines include ''Dal Baati Churma'' (Lentils and rice), ''Pyaz Kachori'' (onion/flour balls), and ''Gatte Ki Sabzi'' (gram flour dumplings with curry). These are common on the menu of just about every restaurant and should definitely be eaten!
+
+Cooking classes are also commonly offered in Udaipur.
+
+There are a couple Thali restaurants where you can get unlimited servings of a selection of Rajasthani and Gujarati dishes (rotis, savoury bites, daals, vegetables, rice, sweets and more). There are also American fast food restaurants such as McDonald's and Subway in the [https://www.forummalls.in/forum-celebrationmall/ Celebration Mall]{{Dead link|date=January 2023 |bot=InternetArchiveBot }} (see listing above). Outside of the old town, you can find street stalls selling cheap chaat (Indian fast food).
+
+There are many rooftop restaurants with romantic views of Lake Pichola. However, in all cases, you will usually have to walk up several flights of stairs to get to them.
+
+* {{eat
+| name=1559 AD | url=https://www.facebook.com/pages/1559-AD/113244786900 | email=
+| address=SH 50, Ambamata | lat= | long= | directions=
+| phone=+91 294 243 3559 | tollfree= | fax=
+| hours= | price=
+| content=Popular with tour groups, this restaurant has a rooftop area with very romantic views of the lake. Elevator.
+}}
+* {{eat | name=Ambrai @ Amet Haveli Hotel | url=http://www.amethaveliudaipur.com/restaurant.html | email=mail@amethaveliudaipur.com | address=Outside Chandpole | lat= | long= | directions= | phone=+91 294 2431085 | tollfree= | fax= | hours= | price=mains: ₹250-400 | content=lake-side level of Lake Pichola, with a view of the City Palace and the nightly fireworks show. Very romantic. Reservations are mandatory. Indian, Chinese, and Continental cuisines.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{eat
+| name=Aravalli @ Trident Hotel | url=http://www.tridenthotels.com/hotels-in-udaipur/restaurant-in-udaipur/aravalli | email=
+| address=Haridasjiki Magri, Mullah Talai | lat= | long= | directions=Near Lake Pichola
+| phone=+91 294 243 2200 | tollfree= | fax=
+| hours=6AM-11PM | price=₹500+
+| content=Superb in every way. You can choose between à-la-carte or the marvelous buffet which is one of the best in Udaipur. A visual delight and a gourmet's paradise. The restaurant is attractive, luxurious, relaxed and has a traditional touch.
+}}
+* {{eat
+| name=Bawarchi Restaurant | url= | email=
+| address=6 Delhi Gate | lat= | long= | directions=east of Gangaur Ghat
+| phone= | tollfree= | fax=
+| hours= | price=Thali: ₹140
+| content=Good food and fast service but it is popular with locals and thus can be very crowded.
+}}
+* {{eat
+| name=Cafe Edelweiss | alt= | url= | email=
+| address=71 Gangaur Ghat | lat= | long= | directions=near the lake; follow the signs
+| phone=+91 294-2425440 | tollfree= | fax=
+| hours= | price=Cinnamon roll/pie slice: ₹50-120; sandwiches: ₹150-250
+| content=A German bakery that has amazing pies, cinnamon rolls, coffees, and sandwiches.
+}}
+* {{eat
+| name=Charcoal @ Pratap Bhawan Hotel | url=http://www.pratapbhawanudaipur.com/ | email=info@pratapbhawanudaipur.com
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=This outdoor rooftop restaurant has a tandoor and a barbecue. Serves Kingfisher Strong beer. Great barbequed dishes.
+}}
+* {{eat
+| name=Cool Cafe Restaurant | url= | email=
+| address=28 Panduwadi, 1st floor, Gadiya Devra, Jagdish Temple Road | lat= | long= | directions=opposite Hotel Gangaur Palace, Gangaur Ghat
+| phone=+91 7665 044332 | tollfree= | fax=
+| hours= | price=Unlimited thali: ₹150
+| content=Really great prices on both food and alcohol. There is a large TV for watching movies and water pipes are also available for use.
+}}
+* {{eat
+| name=Gateway Restaurant | alt= | url= | email=
+| address=Shop No. 2, Jagat Shiromani Temple, Outside City Palace | lat= | long= | directions=
+| phone=+91 294 241 0903 | tollfree=
+| hours= | price=₹50-350
+| content=Rooftop restaurant near the city palace and Jagdish Mandir. Serves Indian food and Italian food
+}}
+* {{eat | name=Hukam: the Family Restaurant | url=http://www.hukamrestaurant.com/ | email= | address=UIT Bridge, Saheli Marg | lat= | long= | directions= | phone=+91 294 256 0400 | tollfree= | fax= | hours= | price= | content=Serves traditional Indian, Mughlai, Rajasthani, Chinese, Continental, and Sizzlers.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{eat | name=Jaiwana Haveli Roof Top Restaurant | url=http://www.jaiwanahaveli.com/services.htm | email=info@jaiwanahaveli.com | address=14 Lal Ghat | lat= | long= | directions=just west of the Jagdish Mandir | phone=+91 294 2411103 | tollfree= | fax= | hours= | price= | content=Another outdoor rooftop restaurant with a great view. Excellent dal baht. It is a bit of a climb to the roof.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{eat | name=Mewar Haveli Hotel Rooftop Restaurant | url=http://www.mewarhaveli.com/services.htm | email= | address=34-35 Lal Ghat | lat= | long= | directions=near Lake Pichola and behind the Jagdish Temple | phone=+91 294 252 1140 | tollfree= | fax= | hours= | price= | content=Covered dining room and rooftop restaurant with beautiful and romantic lake views.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{eat
+| name=Natraj Lodge | alt= | url= | email=
+| address=New Bapu Bazar | lat= | long= | directions=nehind Ashoka Cinema, across from Town Hall
+| phone=+91 94148 51082 | tollfree=
+| hours= | price=Unlimited thali: ₹380
+| content=Very good food in a clean and modern setting. Indian vegetarian food is served by roving waiters and includes naan/paratha, rice, dal curry, paneer, other curries, and yogurt.
+}}
+* {{eat
+| name=Paantya Restaurant @ Shiv Niwas Palace | alt= | url=https://hrhhotels.com/hotels/shiv_niwas_palace/drink-dine.php | email=
+| address=The City Palace Complex | lat= | long= | directions=
+| phone=+91 294 252 8016 | tollfree=
+| hours=7AM-10:30PM | price=
+| content=Traditionally-dressed waiters serve superb food from a varied menu. A great place for that special occasion.
+}}
+* {{eat | name=Raaj Bagh Restaurant @ Hotel Rampratap Palace | alt= | url=http://www.hotelrampratap.com/raajbagh.htm | email= | address=5-B, Alkapuri, Ambamata Road | lat= | long= | directions=Near Fateh Sagar Lake | phone=+91 99833 31808 | tollfree= | fax= | hours=11AM-11PM | price= | content=A garden style restaurant at the edge of Lake Fateh Sagar. Indoor AC seating also available. The best lal maas ever! Excellent service, exceptional food.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{eat
+| name=Rainbow Restaurant | url= | email=
+| address=Lal Ghat Road | lat= | long= | directions=
+| phone= +91 9828267234 | tollfree= | fax=
+| hours= | price=
+| content=Great view. Try the fried shrimp if it is available!
+}}
+* {{eat
+| name=Savage Garden | url= | email=
+| address=22 Inside Chandpole | lat= | long= | directions=
+| phone=+91 294 2425440 | tollfree= | fax=
+| hours= | price=₹100
+| content=Set over several floors of a pleasant building with cascading bougainvilleas and a towering banana tree in its blue-walled courtyard. Besides some standard Indian fare, you can order toned-down, simplified versions of traditional cuisine, such as spinach mutton served with boiled potatoes, grilled fish with mash, and even an unusual vegetarian kela curry or banana curry.
+}}
+* {{eat | name=Whistling Teal | url=http://www.whistlingteal.in/ | email=reservation@whistlingteal.in | address=103 Bhattiyani Chohtta | lat= | long= | directions=inside Jhadhol Haveli, just east of the City Palace | phone=+91 99296-17161 | tollfree= | fax= | hours= | price= | content=One of the most romantic dining spots in Udaipur with a nice view of oasis in the city. Seating is on the lawn or under candle-lit canopies with exquisite traditional Rajasthani thalis. Beautiful garden.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* [http://www.parkviewrestaurant.com/home.html '''Parkview Restaurant'''], located in the prime location opposite the city's town hall and at a convenient proximity of Bapu Bazaar market area, is one of the oldest restaurants in the city. Its history dates back to late 1960s and is still regarded as a favorite family restaurant among city's older residents. This family run restaurant has a genuine mastery over good, affordable dining. Sitting area is quite large and its menu is well balanced with vegetarian as well as non-vegetarian, Indian, South Indian and Chinese cuisines.
+* {{eat
+| name=Natraj Dining Hall & Restaurant | alt= | url= | email=
+| address=22-24 City Station Rd | lat= | long= | directions=
+| phone=+91-294-2487488, +91 9414757893, +91 9799031771 | tollfree=
+| hours= | price=
+| lastedit=2017-02-20
+| content=It is a sister concern of Natraj Lodge. Unlimited thali ₹220, including unlimited sweets (that's the only difference from Natraj Lodge). Food is more delicious than Natraj Lodge but more spicy as well.
+}}
+* {{eat
+| name=Krishna Dal Bati Restro | alt= | url=http://www.krishnadalbatirestro.in | email=info@krishnadalbatirestro.in
+| address=17, 1st Floor, Jal Darshan Market, Hotel Green View Street, Gulab Bagh Road, Udaipur-313001 | lat= | long= | directions=
+| phone=+91 9001055322 | tollfree= | fax=
+| hours= | price=
+| lastedit=2017-02-26
+| content=₹250. Unlimited Dal Bati and Churma. Delicious, worth going at least once.
+}}
+* {{eat
+| name=Vantage Restaurant | alt= | url=https://www.facebook.com/vantagerestaurantudaipur/ | email=vantageudaipur@gmail.com
+| address=G-14 above Hotel Viaan, Trident road Haridas ji ki magri | lat= | long= | directions=
+| phone=+91-9672222872 | tollfree=
+| hours=6:30 AM-11PM | price=
+| lastedit=2019-08-02
+| content=Vantage Restaurant offers two dining areas; the upper deck has a panoramic view of the beautiful city, from Lake Pichola and the City Palace on one side, to Sajjangarh on the other.
+}}
+* '''[https://thenaori.com/best-restaurant-in-udaipur/ Tripti Restaurant]'''  '''-''' THE NAORI, Airport Rd, Janakpuri,Transport Nagar, Udaipur, Rajasthan 313001, Is a Pure Vegetarian Family Restaurant in udaipur near airport serving variety of cuisines, including North Indian, South Indian, Chinese, Continental, and Jain options. Call us [tel:+919166591341 :+919166591341].
+
+==Drink==
+
+* {{drink
+| name=Cafe Coffee Day | url= | email=
+| address=The Celebration Mall | lat= | long= | directions=
+| phone=+91 294-3251162 | tollfree= | fax=
+| hours=10AM - 11PM | price=
+| content=Cafe Coffee Day is famous coffee shop in Udaipur. The chain serves a wide varieties of coffees with Pizza & Sandwiches. All major credit cards are accepted.
+}}
+* {{drink
+| name=Fatehprakash Palace Hotel | url= | email=
+| address=City Palace | lat= | long= | directions=on Lake Pichola
+| phone=+91 294 528008 | tollfree= | fax=
+| hours=7:30AM - 10:30PM | price=
+| content=The open air Sunset Terrace at the Fateh Prakash Palace hotel becomes the heart of the City Palace Complex. People flock there to have a drink, and watch Lake Pichola.
+}}
+* {{drink
+| name=Garden Hotel Udaipur | url= | email=
+| address=Gulab Bagh Rd | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Guests choosing to stay at the Garden Hotel Udaipur will be able to dine at the onsite restaurant. They will also be able to have a drink at the garden bar.
+}}
+* {{drink
+| name=Govinda's Cafeteria | url= | email=
+| address=169 city palace Rd | lat= | long= | directions=jagdish chowk
+| phone= | tollfree= | fax=
+| hours=9AM-9PM | price=
+| content=Serves real '''Lavazza''' espresso. They have a nice real espresso machine and serve a huge variety of excellent Italian coffee. Shakes and frappes also available. Espresso ₹50, caffe latte ₹65, cappuccino ₹60. Spoil yourself with an amazingly yummy brownie shake (made with a whole piece of brownie, chocolate ice-cream and milk, tastes to die for) for ₹120. With A/C.
+}}
+*{{drink
+| name=RTDC Hotel Kajri | url= | email=
+| address=Shastri Circle | lat= | long= | directions=
+| phone=+91 141-5040211 | tollfree= | fax=
+| hours=10AM - 11PM | price=
+| content=Let your spirits soar high at the well stocked bar of Hotel Kajri in Udaipur. The bar features an eclectic selection of both Indian and Rajasthani liquor and wine.
+}}
+*{{drink
+| name=Soul Meet Cafe | url= | email=
+| address=next to Dyaji Bridge (walking bridge) | lat= | long= | directions=big green building—you can't miss it
+| phone=+91 982 804 8586 | tollfree= | fax=
+| hours= | price=
+| content= A perfect place to take in outstanding scenery of the Old Town and the Lake, whilst relaxing with a 'special' lasi and a sheesha.
+}}
+*{{drink
+| name=Tehkhana | alt=Restaurant & Bar | url=https://www.facebook.com/tehkhana/ | email=
+| address=Hitawala complex,Saheli marg | lat= | long= | directions=Saheliyo ki bari
+| phone=+91 2421317 | tollfree=
+| hours=noon | price=
+| content=The Tehkhana Restaurant is a pleasant and elegant contemporary restaurant ideally located near the Sukhadia Circle. With hazelnut coloured walls and vivid paintings this is an ideal place to hang out Choices of Indian, Chinese, Continental, South Indian & Italian cuisines is available to satisfy the taste buds.
+}}
+
+==Sleep==
+Udaipur has a wide range of accommodation options.
+
+===Budget===
+
+* {{sleep
+| name=Anjani Hotel | alt= | url= | email=mail@anjanihotel.com
+| address=77 Gangour Ghat Marg | lat= | long= | directions=
+| phone= | tollfree=
+| checkin= | checkout= | price=₹1,530-2,210
+| content=A former palace. Rooms have balconies with lake views. Rooftop restaurant.
+}}
+* {{sleep
+| name=Gangaur Palace / Ashoka Haveli | url=http://ashokahaveli.com/ | email=contact@ashokahaveli.com
+| address=339 Gangaur Ghat Marg | lat= | long= | directions=
+| phone=+91-0294-2422303 | tollfree= | fax=
+| checkin= | checkout= | price=₹800-1,800 depending on the room, breakfast: ₹170
+| content=A charming haveli centered around a courtyard. Rooftop restaurant.
+}}
+* {{sleep
+| name=Hotel Royal Dezire | alt= | url=http://www.hotelroyaldezire.com/ | email=info@hotelroyaldezire.com
+| address= 35, Nr. R.M.V.Circle, Inside Surjapole| lat=24.578556 | long=73.692567 | directions=
+| phone=+91-9784470239 | tollfree= | fax=
+| checkin= | checkout= | price=From ₹ 800
+| lastedit=2019-01-29
+| content=
+}}
+* {{sleep
+| name=Krishna Ranch | url= | email=
+| address=Near Badi village | lat= | long= | directions=7 km northwest of the city centre
+| phone= | tollfree= | fax=
+| checkin= | checkout= | price=Single: ₹2,000, Double: ₹2,500, breakfast included
+| content=A large ranch with horses in a rural setting. Cottages are spacious and are decorated with regional handicrafts. Great if you want to go bird watching, horse riding, hiking, biking, or exploring the local villages. Transport from Udaipur can be arranged. Some food served is grown on-site.
+}}
+* {{sleep
+| name=Mewar Inn | alt= | url=http://www.hotelmewarinn.com/ | email=info@hotelmewarinn.com
+| address=42 Residency Road | lat= | long= | directions=opposite G.B.H. American Hospital, 3 km northeast of the City Palace
+| phone=+91 294 2411590 | tollfree= | fax=
+| checkin= | checkout= | price=Single economy ₹92 Double economy ₹172 more options until ₹292
+| lastedit=2015-05-30
+| content=20 rooms. Away from the noisy tourist/old town area but easily accessible via tuk-tuk or 10 minutes by foot from Delhi Pol. Price changed in early 2015. Hard to beat the price. The hotel also has a rooftop restaurant.
+}}
+* {{sleep
+| name=Mewargarh Palace | alt= | url= | email=
+| address=733, Near Bade Purohit Ji Ki Haveli, Imlighat | lat=24.5835708 | long=73.6813989 | directions=near Chandpole Gate, just north of the Jagdish Temple
+| phone=+91 98879 47988 | tollfree= | fax=
+| checkin= | checkout=10AM | price=₹650
+| content=5-room homestay accommodation. Rooftop restaurant. Hidden in an alley next to a mosque.
+}}
+* {{sleep
+| name=Padmini Palace | url=http://www.hotelpadminipalace.com/ | email=reservation@hotelpadminipalace.com
+| address=27 Gulab Bagh Road | lat= | long= | directions=directly east of the City Palace
+| phone=+91 294 2414191 | tollfree= | fax=+91 294 2419663
+| checkin= | checkout= | price=From ₹1,200
+| content=20-room hotel across the street from a garden.
+}}
+* {{sleep
+| name=Pleasure Guest House | url= | email=g2barber@gmail.com
+| address=12, Surya Marg, Kotda House, Jagdish Road | lat= | long= | directions=in front of Jagdish Temple
+| phone= +91 98286 26621 | tollfree= | fax=
+| checkin= | checkout= | price=₹350
+| content=A very friendly homestay run by Jitu aka G2, who makes you feel at home. Rooms have balconies. Great views of the palace. Kitchen is available for use.
+}}
+* {{sleep
+| name=Poonam Haveli | url=http://www.hotelpoonamhaveli.com/ | email=
+| address=39 Lal Ghat Road | lat= | long= | directions=on the lake
+| phone=+91 294 241 0303 | tollfree= | fax=
+| checkin= | checkout= | price=₹2,000
+| content=Rooftop restaurant. Great views.
+}}
+* {{sleep
+| name=Rajkamal International | url=http://www.hotelrajkamal.com/ | email=rajkamaludr@gmail.com
+| address=123 Bye Pass Road | lat= | long= | directions=9 km northeast of the City Palace, close to Celebration Mall
+| phone=+91 294 244 0770 | tollfree= | fax=
+| checkin= | checkout= | price=₹800-1,800, depending on the room
+| content=24 rooms.
+}}
+* {{sleep
+| name=Zostel Udaipur | url=http://www.zostel.com/zostel/Udaipur/ | email=
+| address=25-26 Nav Ghat | lat= | long= | directions=near the city palace
+| phone=+91 77288 97595 | tollfree= | fax=
+| checkin= | checkout= | price=Dorm bed: ₹449, Double: ₹1,999
+| content=A great place to meet young travelers. Rooftop café. Free walking tours. Some rooms have a lake view. On a narrow road.
+}}
+* {{sleep
+| name=Shree Gujarati Samaj | alt= | url= | email=thesgsu@bsnl.in
+| address=Opp Paras Mahal Hotel, near Vishal Mega Mart, Ahmedabad Road | lat= | long= | directions=
+| phone=+91 294-3206466, +91 294 2487314 | tollfree= | fax=
+| checkin= | checkout= | price=from ₹250 to 800
+| lastedit=2017-02-20
+| content=
+}}
+* {{sleep
+| name=The Hunting Lodge | alt=Luxury Resort around Udaipur | url=https://www.thehuntinglodge.in/ | email=resvthl@zenniahotels.com
+| address=Near Mahraja college of Management, NH 76, Airport Road | lat=24.611936 | long=73.788658 | directions=
+| phone=+91 96368 37384 | tollfree=
+| checkin=Noon | checkout=10AM | price=₹4881
+| lastedit=2023-10-20
+| content=Hidden among the lush undulating hills of Aravalli, The Hunting Lodge, one of the best resorts around Udaipur, sits among thriving green fields as far as the eye can see. The architecture and aesthetics complement the beauty of natural surroundings. Under the luxury umbrella of Zennia Hotels, The Hunting Lodge is positioned at key locations around the mountain and act as gateway to Udaipur. Within easy reach of the airport and the scenic wonders of Udaipur city, the resort is perfect for those seeking spiritual and recreational delights. There are few resorts that revere nature's gifts like we do, and absolute discretion for our guests is the pattern of our hospitality craft.
+}}
+* '''[https://thenaori.com/ The Naori]''' (Boutique Hotel in Udaipur), 9 Airport Road, Janakpuri, Transport Nagar, Udaipur, Rajasthan 313001, ☏ [tel:+919166591341 +91-9166591341], ✉ sales@thenaori.com. '''Check-in:''' 1PM, '''check-out:''' 11AM. A contemporary Boutique Hotel in Udaipur located just 10 minutes from Maharana Pratap Airport, The Naori combines modern comfort with warm Rajasthani hospitality. Featuring thoughtfully designed rooms, a pure vegetarian restaurant, an elegant banquet hall, and a spacious wedding garden, the hotel is ideal for couples, families, business travellers, and intimate celebrations. Its peaceful location provides convenient access to Udaipur's major attractions while offering a relaxing stay away from the city's bustle. Guests can enjoy comfortable accommodations, attentive service, and a memorable hospitality experience throughout their visit.
+
+===Mid-range===
+
+* {{sleep
+| name=Aashiya Haveli | url=http://www.aashiyahaveli.com/ | email=info@aashiyahaveli.com
+| address=15,17-20, Lal Ghat | lat= | long= | directions=on Lake Pichola
+| phone=+91 94141 67484 | tollfree= | fax=
+| checkin= | checkout= | price=₹1,800
+| content=Spacious rooms with nice views.
+}}
+* {{sleep
+| name=Broadway | url=http://www.hotelbroadwayudaipur.com/ | email=info@hotelbroadwayudaipur.com
+| address=Burman Chambers, UIT Bridge, Saheli Marg | lat= | long= | directions=next to UIT circle
+| phone=+91-294-2560400 | tollfree= | fax=
+| checkin=noon | checkout=10AM | price=Single: ₹1,850-2,450; Double: ₹2,250-2,950
+| content=26 rooms with nice views.
+}}
+* {{sleep
+| name=Chandra Niwas Homestay | url=http://www.chandraniwas.com/ | email=samaudichya@gmail.com
+| address=43/44 Shanti Niketan colony Bedla- Badgaon Link Road | lat= | long= | directions=just outside city centre
+| phone=+91-2942451766 | tollfree= | fax=
+| checkin= | checkout= | price=US$18-36, breakfast included
+| content=Run by the founder of the DAAN foundation (an organization that works to improve education for village children in Rajasthan). Owner will sometimes show you around. Many volunteers stay here.
+}}
+* {{sleep
+| name=Dayal | url=http://www.hoteldayal.com/ | email=
+| address=7 Opposite Kothari Bhawan, near Shastri Circle | lat= | long= | directions=
+| phone=+91 294 241 7864 | tollfree= | fax=
+| checkin= | checkout= | price=₹2,550-2,950
+| content=Clean hotel.
+}}
+* {{sleep
+| name=Devra | url=http://devraudaipur.com/ | email=info@devraudaipur.in
+| address=Sisarma - Bujra Road, Kalarohi | lat= | long= | directions=a 15-minute drive from the city centre
+| phone=+91 294 2431049 | tollfree= | fax=
+| checkin=12:30PM | checkout=11:30AM | price=₹5,500, breakfast included
+| content=Comfortable rural retreat with nice panoramic views. Restaurant on site. Good for relaxing and quiet atmosphere.
+}}
+* {{sleep
+| name=Hotel Boheda Palace | alt= | url=http://www.hotelbohedapalace.com/ | email=info@hotelbohedapalace.com
+| address=Kalaji Goraji, near Lake Palace Road | lat= | long= | directions=directly east of the City Palace
+| phone=+91 294 2424414 | tollfree= | fax=
+| checkin= | checkout= | price=₹2,700
+| content=Features large rooms with Rajasthani decorations, heritage accommodation and dining facility. You can enjoy excellent views of Lake Pichola & the City Palace from this hotel.
+}}
+* {{sleep
+| name=Jagat Niwas Palace Hotel | url=http://www.jagatniwaspalace.com/ | email=mail@jagatniwaspalace.com
+| address=24 - 25 Lal Ghat | lat= | long= | directions=
+| phone=+91 294 2422860 | tollfree= | fax=
+| checkin= | checkout= | price=Standard room: ₹1,850-2,150; Lake view rooms: ₹3,250-6,750, 25% discount in the low season
+| content=A restored 17th-century haveli. Some rooms have lake views, but are much more expensive. Central courtyard. A narrow archway connects the haveli to the old city.
+}}
+* {{sleep
+| name=Jaiwana Haveli | url=http://www.jaiwanahaveli.com/ | email=info@jaiwanahaveli.com
+| address=14 Lal Ghat | lat= | long= | directions=eastern bank of Lake Pichola
+| phone= | tollfree= | fax=
+| checkin=Noon | checkout=10AM | price=Standard room: ₹2,560; Corner room: ₹2,995, 30% discount in the low season
+| content=Formerly the private residence of the Thakur of Jaiwana. 24 rooms, some with lake views. Excellent rooftop restaurant.
+}}
+* {{sleep
+| name=Lake Pichola Hotel | url=http://www.lakepicholahotel.com/ | email=
+| address=outside Chandpole, near Hanuman Ghat | lat= | long= | directions=east of the City Palace
+| phone=+91 294 243 1197 | tollfree= | fax=
+| checkin= | checkout= | price=₹2,250
+| content=Well-maintained heritage hotel.
+}}
+* {{sleep
+| name=Madri Haveli | url=http://www.madrihaveli.com/ | email=info@madrihaveli.com
+| address=70 Ganesh Gati | lat= | long= | directions=
+| phone=+91 294 662 1106 | tollfree= | fax=
+| checkin= | checkout= | price=Peak season: ₹3,500; off peak season: ₹2,750
+| content=14-room hotel in a renovated 300-year old building that belongs to the King of Madri.
+}}
+* {{sleep
+| name=Mahendra Prakash | url=http://www.hotelmahendraprakash.com/ | email=info@hotelmahendraprakash.com
+| address=Lake Palace Road | lat= | long= | directions=just east of the City Palace
+| phone= | tollfree= | fax=
+| checkin= | checkout=noon | price=From ₹2,000
+| content=26 guest room haveli with courtyard and swimming pool. Views of the Sajan Niwas Gardens as well as the city palace. Massage therapy tent.
+}}
+* {{sleep | name=Mewar Haveli | url=http://www.mewarhaveli.com/ | email=info@mewarhaveli.com | address=34-35 Lal Ghat | lat= | long= | directions= | phone=+91 294 2521140 | tollfree= | fax= | checkin=Noon | checkout= | price=₹1,850-2,550 | content=12-room hotel in the style of a traditional Rajasthani haveli. Features views of Lake Pichola, the Old City, Lake Palace, Jagmandir Island Palace and the rugged Aravalli range.
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Mountain Ridge | alt= | url= | email=info@mountainridge.in
+| address=Sisarma | lat= | long= | directions=6km southwest of the city center, off National Highway 76A
+| phone=+91 294 329 1478 | tollfree=
+| checkin= | checkout= | price=₹2,500-5,700
+| content=Peaceful environment. Plenty of activities such as swimming in the pool, trekking, going on a village safari, bird watching, mountain walking, having a massage or just sitting and relaxing with your favorite book with the soothing sounds of nature in the garden.
+}}
+* {{sleep
+| name=Raj Niwas | url=http://hotelrajniwas.com/ | email=jhalays@yahoo.co.in
+| address=16 Lal Ghat | lat= | long= | directions=on Lake Pichola
+| phone=+91-294-2410364 | tollfree= | fax=
+| checkin= | checkout= | price=₹4,000-₹5,000, depending on view
+| content=Newly-built haveli constructed in the traditional style. Rooftop restaurant. Lake views.
+}}
+* {{sleep
+| name=Vishnupriya | alt= | url=https://www.meenakshihotel.com | email=info@hotelvishnupriya.com
+| address=9 Garden Road, near Gulab Bagh | lat= | long= | directions=
+| phone=+91 294 2421313 | tollfree= | fax=+91 294 2421315
+| checkin=noon | checkout=noon | price=Single: ₹3,500-₹4,000; Double:₹4,000-₹5,500
+| content=51-room heritage hotel.
+}}
+* {{sleep
+| name=Hotel Thamla Haveli | alt= | url=https://www.hotelthamlahaveli.com/ | email=
+| address=Nr. Hanuman Ghat  | lat=24.580090 | long=73.680350 | directions=outside Chandpole
+| phone= | tollfree=
+| checkin=10:00 AM | checkout=10:00 AM | price=
+| lastedit=2024-04-23
+| content=Heritage hotel with budget-friendly accommodation, views of the Aravali mountain ranges, the lake, and the old city. 
+}}
+* {{sleep
+| name=Hotel Venktesh | alt= | url=https://www.hotelvenktesh.com/ | email=
+| address=2/5, Dholi Magri, Shivaji Nagar | lat=24.571379 | long=73.699088 | directions=near the railway station
+| phone= | tollfree=
+| checkin= | checkout= | price=
+| lastedit=2024-08-06
+| content=
+}}
+
+===Splurge===
+* {{sleep
+| name=Bhairavgarh Resort | alt= | url=http://www.bhairavgarh.com/ | email=bhairavgarhresort@gmail.com
+| address=Near Maharana Pratap Khel Gaon, Chitrakoot Nagar, Maharana Pratap Khel Gaov, Ahead of Bhuwana Bypass, Sukher | lat= | long= | directions=8 km from bus stand
+| phone=+91 294-3912345 | tollfree= | fax=
+| checkin=Noon | checkout= Noon | price=₹5500 - 14,000
+| content=The resort is in Sukher, in the Aravali range with all modern facilities to make your stay comfortable.
+}}
+* {{sleep | name=Fateh Prakash Palace | alt= | url=http://www.hrhhotels.com/hotels/fateh_prakash_palace/ | email= | address=City Palace Complex | lat= | long= | directions=on the eastern shores of Lake Pichola | phone=+91 294 252 8016 | tollfree= | checkin= | checkout= | price= | content=
+}} {{Dead link|date=November 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Inder Residency | url= | email=
+| address=Goverdhan Vilas, Ekling Nagar, Shikharbadi Rd | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| checkin= | checkout=
+| content=
+}}
+* {{sleep
+| name=The Leela Palace Udaipur | alt= | url=https://www.theleela.com/en_us/hotels-in-udaipur/the-leela-palace-hotel-udaipur/ | email=reservations@theleela.com
+| address=Lake Pichola | lat= | long= | directions=
+| phone=+91 294 670 1234 | tollfree= | fax=
+| checkin= | checkout= | price=
+| lastedit=2017-08-03
+| content=
+}}
+* {{sleep
+| name=Radisson Blu Udaipur Palace Resort & Spa | alt= | url=https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-udaipur-spa | email=reservations@rdudaipur.com
+| address=B-1 Ambamata Scheme | lat=24.59 | long=73.6651942 | directions=
+| phone=+91 294 665 0000 | tollfree=
+| checkin= | checkout= | price=
+| lastedit=2019-11-08
+| content=Opened as a Sheraton on 1st Aug 2010.
+}}
+* {{sleep
+| name=Shikarbadi Hotel Udaipur | alt= | url=https://hrhhotels.com/hotels/shikarbadi_hotel/ | email=crs@hrhhotels.com
+| address=Goverdhan Vilas Sector 14, Hiran Magri | lat=24.542592 | long=73.678079 | directions=
+| phone=+91 294 258 3201 | tollfree=
+| checkin= | checkout= | price=
+| content=The hotel is spread over 250 acres and set amidst the serene wooded landscape of the Aravalis.
+}}
+
+==Stay safe==
+Udaipur is a safe place and the local people are very helpful. However, visitors are advised to take care of their personal belongings, particularly if they have very large amounts of cash, credit cards or are carrying a passport. To avoid pick pocketing, concealed money belts are helpful tools.
+
+Don't leave cash or any valuables in the hotel room. Cross check all hotel, restaurant and lounges bills for errors. Never pay anyone for anything upfront, including taxi drivers. If you are traveling alone then it is advisable to stay in a hotel in Udaipur itself and not in remote areas.
+
+==Stay healthy==
+
+There are many clinics and hospitals in Udaipur which provide quality treatment at affordable prices, and health tourism is on the upswing. The blood bank services are in quick time and it not only serve blood within Udaipur but most of the small towns around the city.
+
+===Government hospitals===
+
+* Ayurvedic Hospital, Moti chohtta (Tel: 2-421968)
+* Maharana Bhopal general hospital (Tel: 2-528811-19)
+* Natural Hospital, Bhatyani chohtta (Tel: 2-422700)
+* T B Hospital (tel: 2-560310)
+* Women's Hospital (Tel: 2-523989)
+
+===Private hospitals===
+
+* Aravali Hospital, 332 Ambamaata Scheme, Mullatalai, Udaipur (Tel: 2430222, 2431222)
+* Goyal hospital, 328-A, Vasant Vihar, Sector-5, Hiran Magri, Udaipur (Tel: 0294-2465764)
+* J.K. Hospital & Research Centre, Bhupalpura, Udaipur (Tel: 2418544)
+* Jagrati Orthopedic Hospital, Hospital Road, Udaipur (Tel: 2529234)
+* Sanjeevani Nursing Home, Sevashram Chowraha, Udaipur (Tel: 2412770)
+* Shreyas Children & Maternity Hospital, Fatehpura, Udaipur (Tel: 2560861)
+*[https://www.chaudharyhospital.in/ Dr. Chaudhary Hospital & Medical Research Center], Udaipur (Tel : 0294 2465566)
+
+===Blood bank===
+*M.B. Govt. Hospital Blood Bank, Udaipur (Ph. No. 0294-2528811)
+*Udaipur Americal International Hospital, 101, Kothi Bagh, Bhatt Ji Ki Bari, Udaipur (Ph. No. 0294-2426000)
+* Udaipur M/s Saral Blood Bank, 30, Bhikharinath ka math, Bhupalpura, Udaipur. (Ph. No. 0294-2416285)
+
+
+==Go next==
+===Day trips===
+Udaipur offers great excursions to its outskirts. Hire a cab or explore by yourself to some of the great escapades on the city outskirts.
+
+* '''Eklingji Temple''' - 22&nbsp;km north of Udaipur is one of the most famous temples of Rajasthan. The magnificent architecture of Eklingnath Temple is simply remarkable.
+* '''[http://www.haldighati.com Haldighati]''' - An important historical site in the context of Rajasthan 40&nbsp;km from the city of Udaipur. The term Haldighati has been derived from the yellow colored soil of the place that gives a sense of turmeric (in Hindi)
+* '''Jagat Temple''' - At the village called Jagat, 58&nbsp;km in the south-east of Udaipur. Built in 961 AD, the Jagat Temple is renowned for its intricate carvings in the exteriors.
+* '''Kankroli''' - A small town 65&nbsp;km from the city of Udaipur mainly known for its temple, which is sited on the banks of renowned Rajsamand Lake.
+* '''Nagada''' - Beside Bagela Lake 23&nbsp;km in the north-west of Udaipur on the way to Nathdwara. Nagda comprises many small and big temples, but the main attraction is gained by its 'Sas-Bahu' temple.
+
+===Further destinations===
+*[[Ajmer]] - An ancient town 288 km from Udaipur is famous among the spiritual and religious sects for the shrine of Khwaja Ajmer Sheriff and the only Brahma temples by the banks of Lake Pushkar.
+*[[Bhilwara]] - The administrative city of Mewar region 168 km from Udaipur. The city contains some of the exquisite neolithic temples that adorn the Nagar style of architecture.
+*[[Bundi]] - An ancient town 275 km from Udaipur inhabited by local tribesmen famous for its historical fortresses and kunds (holy wells).
+*[[Chittorgarh]] - About 140 km from Udaipur, Chittorgarh was the capital of Mewar from 734 AD to 1559. Chittorgarh Fort is a massive fort situated on a hilltop near Chittorgarh town in Rajasthan state in India.
+*[[Jodhpur]] - A popular gateway to the Thar Desert located 269km from Udaipur with the massive Mehrangarh Fort and access to Osiyan desert (no direct train from Udaipur).
+*[[Kumbhalgarh]] - A 15th-century fortress, built by Rana Kumbha of Mewar, with 36 km of walls. Over 360 temples are within the fort. It also has a wildlife sanctuary. Located in Rajsamand District, 64 km from Udaipur. The vista from the top of the palace typically extends tens of kilometers into the Aravalli hills.
+*[[Mount Abu]] - A popular tourist hill station 185 km from Udaipur. highest peak on the mountain is Guru Shikhar, at 1722 m above sea level. Mount Abu is home to a number of Jain temples especially the [[Dilwara Temples]].
+*[[Nathdwara]] - Shri Nathdwara (a pathway to Lord Shri Krishna) lies 48 km from Udaipur and literally means the gateway to the Lord. Devotees throng the shrine in large numbers during occasions of "Janmashtmi", the day of the Lord's birth, and other festivals like Holi. It is famous for its 'pichwai' paintings, with Shri Krishna in the centre and is recognized for profuse use of gold colour.
+*[[Ranakpur]] - Ranakpur is widely known for its magnificent marble Jain temple devoted to Lord Adinath and is a "must see". Ranakpur is located between Jodhpur and Udaipur, in a valley on the western side of the Aravalli Range. Easily accessed by road, Ranakpur is around 100 km north of Udaipur. Its architecture is said to be better than even that of famous Taj Mahal. It is said that the experience of visual treat inside the temple can hardly be described in words. Light colored marble has been used for the construction of this grand temple. The temple, with its distinctive domes, rises majestically from the slope of a hill. Over 1444 marble pillars, carved in exquisite detail, support the temple. The pillars are all differently carved and no two pillars are the same. There is one beautiful carving made out of a single marble rock where there are 1008 heads of snakes and numerous tails over the head of  Lord ParsvaNatha. One cannot find the end of the tails. The image faces all four cardinal directions. The temple is designed as chaumukha—with four faces. The construction of the temple and quadrupled image symbolize the Jain Tirthankara's conquest of the four cardinal directions and hence the cosmos.
+
+{{IsPartOf|Udaipur Division}}
+{{usablecity}}
+{{geo|24.57769|73.69985|zoom=15}}

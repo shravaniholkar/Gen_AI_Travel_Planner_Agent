@@ -1,0 +1,22 @@
+# Install inside the virtual environment:  pip install -r requirements.txt
+# --- API (backend) ---
+fastapi
+uvicorn[standard]
+# --- data collection ---
+requests
+beautifulsoup4
+playwright          # only for data_collection/hotel_scraper.py (MakeMyTrip, now blocked); then: playwright install chromium
+# --- AI agent (Gemini + RAG) ---
+python-dotenv
+langchain-core
+langchain-text-splitters
+langchain-chroma
+chromadb
+langchain-huggingface
+sentence-transformers
+langchain-google-genai
+# --- frontend (Streamlit calls the API) ---
+streamlit
+folium
+streamlit-folium
+plotly

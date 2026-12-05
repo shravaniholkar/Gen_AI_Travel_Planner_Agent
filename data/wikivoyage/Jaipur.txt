@@ -1,0 +1,1246 @@
+{{pagebanner|unesco_whs=yes|unesco_cc=yes<!-- City of Crafts and Folk Arts -->|dotm=yes|origin=-1,0}}
+
+'''Jaipur''' ([[Hindi phrasebook|Hindi]]: जयपुर ''Jaypur''), also known as the ''Pink City'', is the capital of Indian state of [[Rajasthan]], and its largest city. The city was built in the 18th century by Sawai Jai Singh as India's first planned city, and today it's a major tourist attraction for Indians and for international visitors. It is a very picturesque city with splendid palaces, forts and historical monuments and belongs to the tourist '''Golden Triangle''' along with [[Delhi]] and [[Agra]]. It hosts several attractions including the City Palace, Govind Dev ji Temple, Vidhan Sabha, Birla Temple and several massive Rajput forts. It also serves as a stepping stone for those heading to the desert cities of [[Jodhpur]] and [[Jaisalmer]].
+
+Jaipur is growing fast and various development projects are being undertaken by the government and private enterprises.
+
+Jaipur's nickname, the Pink City, is due to its distinctly coloured buildings, which were painted this colour to imitate the red sandstone architecture of Mughal cities. The present earthy red colour originates from repainting of the buildings undertaken for a visit by the Prince of Wales in 1876.
+
+==Understand==
+[[File:LL-Q1568 (hin)-Medhi jyoti-जयपुर.wav]]
+===History===
+[[File:City Palace-Jaipur-India0010.JPG|thumb|City Palace]]
+Jaipur ([[Hindi]]: ''JIGH-poor'') gets its name from its founder Maharaja Jai Singh II (1693-1744), a great warrior and astronomer. He came to power at the age of 11 on the death of his father Maharaja Bishan Singh. Jai Singh's lineage can be traced back to the Kucchwaha Rajput, clan who came to power in the 12th century. They were long-term rivals to the Sisodia Rajputs who ruled from [[Mewar]]. This rivalry led them to ally with the Mughals, and this alliance resulted in them eventually gaining a pre-eminent position in Rajasthan.
+
+Ruling from the magnificent Amber Fort which they built, the might of the Kucchwahas encompassed the kingdoms of [[Mewar]] and [[Marwar]]. After Jai Singh came to power, there was moment of disquiet when he supported Aurangzeb's son Azam Shah's bid to the throne. Azam Shah lost the battle of succession to his brother Bahadur Shah, who demanded Jai Singh's removal and the installation of Vijay Singh to the throne of Jaipur. Jai Singh, not one to take setbacks lying down, formed a formidable front against the Mughals by aligning himself with other Rajput states and reinstated himself.
+
+After the dust had settled, peace reigned, the kingdom prospered and its borders expanded. Jai Singh built the city around the Amber Fort to serve as his capital, and the city was named Jaipur, after himself. Much of the credit for Jaipur goes to Vidhyadhar Bhattacharya, the chief architect from Bengal who, with Jai Singh's approval, founded the city on strong scientific principles, laid out according to the Shilpa Shastra, the ancient architectural manual. It remains one of India's best planned cities. However, expansion meant that the limited sources of water proved inadequate for the city.
+
+After Jai Singh's death in 1744, his sons squabbled for power and without a monarch, the kingdom became open to invasion and neighbouring Rajput states and the Marathas usurped large areas of kingdom. The core, however, remained part of the kingdom, which lasted during British times.  As with the Mughals, Jaipur maintained good relations with the British and during the war of independence in 1857 remained loyal to the Raj. Yet, the British gradually began to undermine the independence of the state and exercised greater control over the administration.
+
+In 1876, Maharaja Ram Singh painted the entire city pink, traditionally a colour associated with hospitality, to welcome the Prince of Wales (later King Edward VII) to the city. The tradition has been maintained and today all residents in the old city are compelled by law to preserve the pink colour. Jaipur has thereby earned the sobriquet of '''Pink City'''.
+
+Maharaja Ram Singh also built the Ramgarh Lake to supply water to the burgeoning city. During the 19th and 20th centuries, the city's population spread beyond its walls. In 1922, Man Singh II ascended to the throne and it was during his reign that civic buildings like the secretariat, schools, hospitals and other public buildings were built. After independence, Jaipur merged with the states of Jodhpur, Jaisalmer and Bikaner to form the state of Rajasthan. In 1956, Jaipur became the capital of the state of Rajasthan.
+
+===Climate===
+{{climate chart
+|Jaipur
+|8.4 |22.5 |5.9
+|12.0 |26.1 |10.2
+|17.4 |32.0 |4.4
+|22.8 |37.6 |7.1
+|27.1 |41.1 |12.2
+|27.9 |39.7 |61.9
+|26.2 |34.8 |190.5
+|24.9 |32.7 |203.4
+|24.0 |34.2 |79.6
+|20.1 |34.1 |19.4
+|14.4 |29.6 |1.9
+|9.9 |25.1 |3.8
+
+|float=right
+|clear=right
+| description =Source: IMD
+}}
+
+Jaipur's climate is characterised as semiarid, with just a few rainy days per month for most of the year. The exception is the monsoon period from June to September, when heavy rain and thunderstorms are commonplace. Expect daytime highs of above +20°C throughout the year, and prepare for scorching heat in May and June. During the winter temperatures are mild, and while nighttime temperatures seldom drop much below +10°C, Jaipur has experienced temperatures below freezing.
+
+===Read===
+
+*Sarkar, Jadunath, (2009). ''A history of Jaipur''. New Delhi: Orient Blackswan. A well written account of the history of Jaipur by prominent historian Sir Jadunath Sarkar.
+*''Jaipur – [[Nagaur]] - Deshnoke (India Charming Chaos)'' by Johnny Fincioen. This book concentrates on Jaipur and two small villages and puts them in historic context. The text and the 190 original pictures offer the reader a holistic view of the particular way of life in Rajasthan.
+
+===Tourist information ===
+* [https://www.tourism.rajasthan.gov.in/ Rajasthan Tourism] website
+
+==Get in==
+
+===By plane===
+* {{go
+| name=Jaipur International Airport | alt={{IATA|JAI}} | url= | email=
+| address=Sanganer | lat=26.824167 | long=75.812222 | directions=
+| phone= | tollfree=
+|fax=| hours= | price=
+| wikipedia=Jaipur International Airport | wikidata=Q572387
+|lastedit=2019-10-14
+| content=Offers sporadic (chartered) service from [[London]] and [[Dublin]]. Direct flights from Singapore, Bangkok, Sharjah, Muscat and [[Dubai]] are also available. Jaipur also has daily domestic air links with many Indian cities such as [[Jodhpur]], [[Udaipur]], [[Aurangabad]], [[Delhi]], [[Hyderabad]], [[Kolkata]], [[Goa]], [[Chennai]], [[Ahmedabad]], [[Bangalore]], [[Mumbai]], [[Pune]] and [[Indore]].
+}}
+
+===By train===
+[[File:Jaipur 03-2016 31 Jaipur railway station.jpg|thumb|Jaipur Junction]]
+[[Rail travel in India|Indian Railways]] connects Jaipur from all over the country and is one of the cheapest options. A number of daily trains arrive from [[Delhi]], [[Ahmedabad]], [[Agra]], [[Mumbai]], [[Jodhpur]], [[Kota]], [[Alwar]] and [[Ajmer]]. Daily connections are also available for [[Udaipur]], [[Chittorgarh]], [[Bikaner]], [[Jaisalmer]], [[Barmer]], [[Kolkata]], [[Jammu]], [[Pathankot]], [[Ludhiana]], [[Kanpur]], [[Roorkee]], [[Haridwar]], [[Gwalior]], [[Indore]], [[Jabalpur]] and [[Bhopal]].
+
+Long-distance trains arrive from many other major cities including [[Lucknow]], [[Prayagraj]], [[Varanasi]], [[Vadodara]], [[Surat]], [[Nagpur]], [[Bilaspur (Chhattisgarh)|Bilaspur]], [[Raipur]], [[Patna]], [[Ranchi]], [[Bhubaneswar]], [[Puri]], [[Chennai]], [[Bangalore]], [[Mysore]], [[Hyderabad]], [[Goa]], [[Mangalore]], [[Kozhikode]] and [[Kochi]].
+
+The most popular option from Delhi are Vande Bharat and Shatabdi Express trains. The Shatabdi Express train departs New Delhi station at 06:05 and reaches Jaipur at 10:30AM.
+
+There are three major railway stations: {{marker|type=go|name={{station|Jaipur Junction|city=india|nwr}}|wikidata=Q6124154}}, which is the main station, Durgapura and Gandhinagar (Jaipur) — which is not to be confused with the [[Gandhinagar]] that is the capital city of the state of [[Gujarat]]. All trains stop at Jaipur Junction and a few trains stop at Durgapura and Gandhinagar stations also.
+
+===By bus===
+There is an excellent bus service between Jaipur to Delhi by Rajasthan State Road Transport Corporation (RSRTC) with buses approximately every half an hour in both directions. Non-AC and AC Volvo bus services are offered. The air-conditioned bus is taken through a well-maintained highway and has good shock absorbers. From Delhi you can board the bus from Bikaner House on Pandara Road next to India Gate. From Jaipur you can board the bus from Narayan Singh Circle or the main Sindhi Camp bus stand. You can also book tickets up to 6 days in advance from both these places. These buses typically take 6 hours for the Volvo and 6-7 hours for the others. There are also some private bus operators from Dhaula Kuan in Delhi and outside of Sindhi camp in Jaipur. No need to make advance reservations. The buses journey along bumpy backroads to avoid toll roads, and their shock absorbers are not good.
+
+If you plan to leave from Delhi IGI Airport, you can get off the bus at Dhaula Kuan and get an autorickshaw (to the bus stand) or perhaps a taxi from there. No need to enter the congested Delhi.
+
+Express buses to several cities and towns within Rajasthan, such as Kota and [[Bundi]], are also available.
+
+===By car===
+
+This is the most popular way of reaching from Delhi. The journey by car from Delhi to Jaipur takes less than 4 hr. National Highway no. 8 connects Delhi to Jaipur via the industrial township of [[Gurgaon]]. The road is excellent.
+
+There are also many car rental services in Delhi which can provide chauffeur-driven cars to Jaipur.
+
+==Get around==
+{{Mapframe|26.925|75.823|zoom=13|width=520|height=560}}
+{{Mapshapes|Q6124135}}<!-- Metro -->
+{{mapshape|wikidata=Q123256799,Q123256808,Q123256836}}
+
+===By RTDC bus===
+It is the best and cheaper way to visit the Jaipur Local Sights by [http://rtdc.tourism.rajasthan.gov.in/Client/CityTour.aspx RTDC] (Rajasthan Tourism Dept. Corp.) There will be one guide with each bus to give you brief info about all sights. The full day tour, as of 2019, costs ₹600.
+
+===By metro===
+[[File:Jaipur 03-2016 34 Jaipur Metro.jpg|thumb|Jaipur Metro]]
+The '''[http://transport.rajasthan.gov.in/jmrc Jaipur Metro]''' provides a fast, reliable and inexpensive way to get around the city. The '''Pink Line''' {{rint|jaipur}} runs from '''Mansarovar''' to '''Badi Chaupar''' station, which is in the centre of the walled town (a.k.a the Pink City). Fares range between ₹5 and ₹25.
+
+===By autorickshaw===
+[[File:Jaipur City - View from Hawa Mahal 2.jpg|thumbnail|View from Hawa Mahal to one of Jaipur's bustling streets]]
+'''Autorickshaws''' (tuk-tuks) are probably the best way to reach places in the outskirts of Jaipur such as Amber Fort or Galtaji, where getting a taxi or Uber/Ola to go back to the city may be tricky. They are generally more expensive than Uber/Ola, but they are readily available and don't require waiting time.
+
+Hiring an autorickshaw for a whole day to go to Amber Fort, Tiger Fort, Jal Mahal, and other areas costs anywhere between ₹450 to ₹550 (as of 2018). A common scam is drivers asking for extra money throughout the day for parking fees, petrol, and other things along the way. Always agree on an ‘all-in’ price that includes their time, petrol, lunch, and parking fees. It's not uncommon for people to agree to ₹500 and pay close to ₹1000 with all of the surprise fees. Lastly, make sure you and the driver agree that they will take you to the site and not close to it ‘just for photographs’.
+
+Prepaid autos are available at the Jaipur railway station and the Sindhi Camp bus stand, although prices are a little inflated and often the same as you get with minimal bargaining.
+
+At a certain point, the rates were revised to ₹350-400. The autorickshaw wallas will tell you to take the slip from the police booths. You can also go directly without the slip, but don't forget to [[bargain]] over the price in that case; it could be much cheaper. It'll be best if you start your sightseeing by 10:00 as some of the major spots close by 16:30 and each spot takes a lot of time, especially the forts.
+
+Some autorickshaw drivers will try to trick you into paying more than the agreed amount after the trip is over, but you should stick to the original amount decided. Police in Jaipur are very friendly, so in case you feel the autorickshaw driver is trying to misguide you or force you to hand over extra money, just refer the dispute to the police officers at various spots.
+
+Also some autorickshaw drivers will tell you to buy artefacts and gifts from some shops especially some on the way to Amber Fort. These shops operate on commission to the auto driver and fleece you. If you want to buy souvenirs, get them in city's main shopping areas like Bapu Bazaar.
+
+Take along some of your own information about the eating and shopping places as the drivers have their fixed commissions at shops and eating outlets, so you might end up paying more for an item or eating at an undesirable place.
+
+Autorickshaw drivers have been known to work together with the gem scammers. If you hire an autorickshaw for the day, he may suggest that you 'go for a beer' afterwards, and if you accept you will be introduced to the main man on the scam attempt, usually a very charismatic person who is clearly much wealthier than his rickshaw-driving 'friend'. Use common sense: why would a rickshaw driver who earns ₹350 per day (minus petrol) want to take you to a bar where beers are ₹75? Politely decline these invitations as they are invariably more trouble than they are worth.
+
+===By local bus===
+City bus #5 connects directly Amber Fort, Hawa Mahal, New Gate and the intersection of MI Road and Railway Rd every 10 min until 9PM.
+
+City bus #2 runs from the train station up Station Road to the City Palace, Minar, Observatory, etc. The bus driver will try to charge you more. They also sometimes ask you if you need change, or say they don't have change, despite it being obvious they do.
+
+The buses are generally overcrowded and are in a poor condition. You can view [http://www.jaipurbus.com/route_map.html this link]{{Dead link|date=January 2026 |bot=InternetArchiveBot }} to learn about the bus routes in Jaipur. Fares are by distance, as shown [http://www.jaipurbus.com/fare.html on these charts]{{Dead link|date=February 2026 |bot=InternetArchiveBot }}.
+
+===By cycle-rickshaw===
+[[File:India-6526 - Flickr - archer10 (Dennis).jpg|thumbnail|Cycle rickshaws and other traffic]]
+'''Cycle-rickshaws''' are cheaper, but the amount of time it takes quickly makes it worth paying a few extra rupees and going by autorickshaw, bus or taxi. The advantage of traveling by cycle-rickshaw is that you can cover some great places in the narrow lanes of Jaipur which can not be seen if you hire some other mode of transport.
+
+===On foot===
+Walking around the old town (Pink City) is certainly a highlight, and should be done on shopping business hours; otherwise, streets can be deserted and it might be a bit unsafe, especially for solo women. While the Pink City has footpaths, they are often obstructed so you will have to walk on the road. Also, be careful with crossing the streets at the multi-lane roads. Even so, the Pink City's staggering architecture and endless colorful bazaars make walking around a treat, and many points of interest, like the Hawa Mahal, City Palace and Jantar Mantar are close by each other. As in many Indian cities. however, you need to be prepared to cope with the traffic, noise, pollution and litter in the streets.
+
+===By taxi===
+The taxis in Jaipur are very convenient and comfortable. Most of the vehicles are Maruti Omni Vans or Tata Indica cars, which are much safer than Auto rickshaws, and the drivers are polite. If you are alone or going to an unknown destination, you are strongly advised to choose this option, even though the rates will be double that of an autorickshaw. you must call for a taxi, as it is nearly impossible to hail one unless you are at a major point like the airport. When you call, you should negotiate a fare (or agree on using the meter) and get the taxi's 'number'. The taxi will come pick you up, and call you when they are close. Taxis generally have yellow licence plates with black letters. Some taxis are yellow & black, which helps to differentiate them from the private cars.
+
+Rideshare apps are also popular locally.
+
+===By car===
+Car rental is one of the effective alternatives for wandering around in Jaipur. Almost all of the car rental services in India including Zoomcar, Myles and Avis offer services in Jaipur.
+
+==Fees and permits==
+The ticket price for each point of interest is posted on the [http://tourism.rajasthan.gov.in/ Rajasthan Tourist Government Office website] Big discounts apply if you can show a student ID. 
+
+===Composite tickets===
+The composite ticket includes '''Amber Fort''', '''Jantar-Mantar''', '''Hawa Mahal''', '''Albert Hall (Central Museum)''', '''Nahargarh Fort''', '''Sisodia Rani Palace/Garden''', '''Vidyadhar Garden''', and '''Isarlat tower (Swargasuli)'''. The '''Composite Ticket''' is for sale at all archaeological monuments and costs ₹300/40 Indian adult/student and ₹1000/200 foreign adult/student (2018). The ticket is valid for two days.
+
+==See==
+===Amber Fort===
+[[File:Jaipur 03-2016 04 Amber Fort.jpg|thumb|240px|Amber Fort]]
+* {{see
+| name=Amber Fort | alt=अंबेर क़िला ''Amber Qilā'' | url=http://www.tourism.rajasthan.gov.in/amber-palace.html | email=
+| address= | lat=26.985486 | long=75.851345 | directions=11 km North of central Jaipur, local bus #5 from Hawa Mahal or New Gate
+| phone=+91 14 1253 0293 | tollfree=
+| hours=8AM-6PM | price=₹100/20 for Indian adult/student and ₹500/100 for foreign adult/student. Included in the '''Composite Ticket'''. There is a special evening viewing from 6:30-9AM, ₹100 for all, Composite Ticket not valid. Camera: free. Audioguides ₹200. Elephant rides: ₹1100. Consider not taking elephant rides as there have been many reports of these animals not being kept and cared for in humane ways
+| wikipedia=Amer Fort | wikidata=Q456817
+| lastedit=2018-10-14
+| content=This massive fort-palace complex built in hybrid Hindu-Muslim style dates back to Raja Man Singh and was the royal palace of the Kachwahas from c. 1600-1727. It's one of six [[UNESCO World Heritage]] forts in Rajasthan. The name has nothing to do with the rather pretty pastel yellow colour; instead, the fort is named after the area of Amber, in turn named after the goddess Amba.
+}}
+
+The fort grounds are sprawling and the information panels (Hindi/English) are somewhat limited, so it might be worth getting an audio guide or a real guide. It's a bit of a hike up from the town, and the touristy thing to do is to ride on an elephant to the top (in order to get an elephant it is better to arrive there in the morning, otherwise at midday the elephants are done working; however, the road that the elephants walk on is not so long). If you hire a genuine guide, you will be taken not only to the Amber Fort but also to the Rajasthan Kala Mandir (a government operated shop) to buy souvenirs. Guides get a 2% commission on the items you buy there. Also see the ''Amber Light Show'' below. The site has come under scrutiny as tourists claim to have witnessed the elephants being beaten by handlers. If you walk up the hill to the Jaigarh Fort be prepared to pay the entry fee as the path terminates at a ticket window and there is no way around to the road.
+
+The main sights within the fort include the following:
+* {{see
+| name=Dalaram Bagh | alt= | url= | email=
+| address= | lat=26.986250 | long=75.853333 | directions=
+| phone= | tollfree=
+| hours= | price=
+| image=Dilaram Bagh, Amber 2016.jpg | wikidata=Q97119523
+| lastedit=2026-03-11
+| content=
+}}
+* {{see
+| name=Diwan-i-Am | alt=Hall of Public Audience | url= | email=
+| address= | lat=26.986251 | long=75.850962 | directions=
+| phone= | tollfree=
+| hours= | price=
+| lastedit=2026-03-11
+| content=
+}}
+* {{see
+| name=Sheesh Mahal | alt=Glass Palace | url= | email=
+| address= | lat=26.985766 | long=75.850642 | directions=
+| phone= | tollfree=
+| hours= | price=
+| lastedit=2026-03-11
+| content=A palace adorned with thousands on thousands of mirror tiles on the walls and ceiling.
+}}
+
+===Forts===
+* {{see
+| name=Jaigarh Fort | alt= | url=http://tourism.rajasthan.gov.in/jaipur#jaigarh-fort | email=
+| address= | lat=26.986654 | long=75.845654 | directions=A 1 km walk uphill from '''Amber Fort''', or ₹100/200 for motorbike/auto-rickshaw
+| phone=+91 14 1267 1848 | tollfree=
+| hours=9AM-4:30PM | price=₹35/100 for Indian/foreigner. Camera: ₹50 (if you do not disclose that you have a camera and later the police/their person sees you talking a photo (e.g. with your phone) they may ask you to show your ticket, and if you don't have one, will either ask you to buy the ₹50 ticket or penalise you). Video ₹200. Automobile ₹50
+| wikipedia=Jaigarh Fort | image=Rajasthan-Jaipur-Jaigarh-Fort-perimeter-walls-Apr-2004-01.JPG | wikidata=Q2722759
+| lastedit=2026-03-07
+| content=Never conquered in battle, this was considered the strongest of the three forts in the area. It is best-known as the site of the world's largest cannon, the ''Jaivana'', which was test-fired only once &mdash; according to legend, despite using only the half the design amount of gunpowder, the cannonball flew {{km|35}}! A better reason to visit the fort, though, are the scenic gardens at the other end and the spectacular views over the Amber Fort and the hills around. The remains of the foundry where the Jaivana (and many more) were cast are also in the fort grounds. There are multiple boards with "no tips allowed," in case someone is bothering you.
+}}
+* {{see | name=Nahargarh Fort | alt= | url=http://tourismtravelindia.com/rajasthanportal/touristattractions/NAHARGARH.html | email= | address=Krishna Nagar, Brahampuri | lat=26.939946 | long=75.816768 | directions= | phone=+91 14 1518 2957 | tollfree= | fax= | hours=10AM-6PM | price=₹50/200 for Indians/foreigners. Included in the 5-monument Composite Ticket. ₹400/₹700 (Indian/foreigners) for the tour of the Wax Museum and the Sheesh Mahal. | wikidata=Q2723401 | wikipedia=Nahargarh Fort | lastedit=2017-08-17 | content=The smallest of the three forts, notable primarily for excellent views over Man Sagar lake and the vast sprawl of Jaipur. Built in 1734 by the Maharaja Sawai Jai Singh II in a mix of Indian and European styles, the fort also houses the (relatively) compact Madhavendra Bhawan palace, although its former splendour is fading under layers of graffiti and pigeon droppings. Some of the film ''Rang De Basanti'' were shot at this fort. To get to the area where the "Pathshala" song was shot, take a left turn as soon as you enter the fort. An autorickshaw can be taken from the stand in front of the Amber fort. The fort also houses the Jaipur's Wax Museum and Sheesh Mahal, although tickets for these have to be bought separately and are ridiculously expensive. Beware if buying the Wax Museum and Sheesh Mahal combo ticket, you'll be paraded through the largely unimpressive museum and then be told to queue for the Sheesh Mahal which can last from 30 minutes to 2 hours.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+===Palaces===
+[[File:Hawa Mahal 2011.jpg|thumb|240px|Hawa Mahal]]
+[[File:Jal Mahal. 2009.jpg|thumb|240px|A view of Jal Mahal from the road to Amber Fort]]
+
+* {{see
+| name=City Palace | alt= | url=https://royaljaipur.in/ | email=
+| address=Jaleb Chowk | lat=26.925500 | long=75.823600 | directions=Inside the old city, close to New Gate and Hawa Mahal, metro: {{station|Badi Chaupar|pink}}
+| phone=+91-141-4088888, +91-141-4088855 | tollfree=
+| hours= | price=₹400 for Indians, ₹1200 for foreigners, half price(₹200/₹600) for students, children below 12, Indian senior citizens and Indian defense personnel; a composite ticket (₹500/₹300) for Indians (₹1700/₹850) for foreigners gives extra access to Jaigarh Fort and Royal Cenotaphs
+| wikipedia=City Palace, Jaipur | image=Jaipur 03-2016 22 City Palace complex.jpg | wikidata=Q2723395
+| lastedit=2026-03-07
+| content=An imposing blend of traditional Rajput and Mughal architecture. It is a vast palace complex occupying nearly one-seventh of the Pink City. It was built by Maharaja Jai Singh II. The complex is divided into a series of courtyards, sprawling gardens and buildings. It is home to several palatial structures like the '''Chandra Mahal''', (home to present Maharajah of Jaipur), '''Mubarak Mahal''' (housing a textile museum), '''Diwan-e-Khas''' (or Hall of Private audience housing the two largest silver vessels in the world, which are duly mentioned in the Guinness book), the '''Diwan-e-Aam''' ( or Hall of Public Audience) and the gateway '''Ridhi Sidhi Pol''' (with four small doorways decorated with motifs depicting the four seasons). Be warned that although they sell tickets for taking photos with a camera inside, most exhibits inside have a "no photography" sign.
+}}
+*{{see
+| name=Hawa Mahal | alt=Palace of Breeze | url=http://museumsrajasthan.gov.in/monument/hawa-mahal | email=
+| address= | lat=26.924000 | long=75.826720 | directions=
+| phone= | tollfree=
+| hours=9AM-5PM | price=₹10 for Indians, ₹200 for foreigners. Included in the Composite Ticket, free on 18 May. Camera free
+| wikipedia=Hawa Mahal | image=East facade Hawa Mahal Jaipur from ground level (July 2022) - img 01.jpg | wikidata=Q836531
+| lastedit=2026-03-07
+| content=Built in 1799 by Maharaja Sawai Singh as part of City Palace, it was an extension of the ''Zenana'' (women's) chamber. Its purpose was to allow royal ladies to observe everyday life in the street below without being seen. It is a five storey high red sandstone structure complete with over 950 windows. The breeze (or hawa in Hindi) circulates through these windows, giving the palace its name. The iconic facade is best seen from the street, which is free.
+}}
+* {{see
+| name=Jal Mahal | alt=Water Palace | url= | email=
+| address=Jal Mahal Amer Road | lat=26.953333 | long=75.846111 | directions=on the way to Amer Road
+| phone= | tollfree=
+| hours= | price=Free to view and photograph, but as of 2015, it is private property, so you probably won't be allowed to enter
+| wikipedia=Jal Mahal | image=Jal Mahal Palace in Jaipur, 20191218 1427 9226.jpg | wikidata=Q2757538
+| lastedit=2026-03-07
+| content=This beautiful Jal Mahal or water palace was made by the King of Amber in the middle of the Man Sagar Lake. The Jal Mahal represents the use of Mughal and Rajput architecture style.
+}}
+* {{see
+| name=Mundota Fort and Palace | alt= | url= | email=
+| address= | lat=26.960000 | long=75.620000 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Mundota Fort and Palace | image=RK 3457.CR.jpg | wikidata=Q15260236
+| lastedit=2026-03-07
+| content=A 450-year-old palace, built around 1550 by Jaswant Singh.
+}}
+
+===Temples===
+[[File:Birla Temple in Jaipur.jpg|thumb|Birla Temple]]
+[[File:GaltaTempleWater.jpg|thumb|Galtaji]]
+* {{see
+| name=Akshardham Temple | alt= | url= | email=
+| address=Vaishali Nagar | lat=26.90222 | long=75.74062 | directions=
+| phone=+91 141 224 6100 | tollfree= | fax=
+| hours= | price=
+| content=
+}}
+* {{see
+| name=Birla Mandir (aka The Marble Temple) | alt=Lakshmi Narayan Temple | url=http://www.jaipur.org.uk/temples/birla-temple.html | email=
+| address= | lat=26.892161 | long=75.815530 | directions=below the well-known Moti Dungri Fort
+| phone=+91 98295 95467 | tollfree=
+| hours= | price=Free
+| wikipedia=Birla Mandir, Jaipur | image=Jaipur - Birla Temple (7122464805).jpg | wikidata=Q4916529
+| lastedit=2026-03-07
+| content=This is a relatively new temple made of white marble with beautiful carvings. It covers a vast area in Jaipur city and is built in a contemporary manner. Birla Temple is completely constructed with the finest high-quality white marbles. In addition to having statues and paintings of Hindu deities, the temple has pictures of famous philosophers from around the world including Socrates, Confucius and Zoroaster. No bags (besides purses), food, cameras. No photos allowed in the temple, but rules are not enforced outside.
+}}
+* {{see
+| name=Galtaji | alt=Shree Galta Ji; Monkey Temple | url=http://www.galtaji.org/ | email=
+| address=10 km from Jaipur on Jaipur-Agra highway near Sisodia Rani Garden | lat=26.916920 | long=75.858120 | directions=
+| phone= | tollfree=
+| hours= | price=₹100 for foreigners, ₹150 camera charge
+| wikipedia=Galtaji | image=GaltaTempleOverview.jpg | wikidata=Q3635211
+| lastedit=2026-03-07
+| content=An ancient Hindu pilgrimage site. The main temple, Galtaji, is constructed in pink stone. The temple has a number of pavilions with rounded roofs, exquisitely carved pillars and painted walls. The temple is surrounded by natural springs and reservoirs that are considered holy. There are also seven tanks or ''kunds'' here. There are two routes to reach the temple: if you arrive from west you will have to hike uphill and downhill for about 20 minutes; the eastern gate is easily accessible by car, though it is a longer journey to get there.
+}}
+* {{see
+| name=Galwar Bagh | alt= The Monkey Temple | url= | email=
+| address=Eastern edge of the city | lat=26.91679 | long=75.858903 | directions= adjacent to Suriya Mandir (aka The Sun Temple)
+| phone= | tollfree= | fax=
+| hours= | price=
+| content= Locals and tourists come here to feed the surprisingly tame monkeys, use the temples, and enjoy the views. You can climb to the top of the hill and then down into the valley to see the Monkey Temple, while enjoying the company of countless monkeys, goats and other animals. At the top of the hill, you turn right to reach the Sun Temple for one of the best views of the city, especially at sunset. Monkey food is available for purchase at the bottom of the hill. Entrance to the temples are free, but local religious people may ask for donations and there is a ₹50 charge for using a camera.
+}}
+* {{see
+| name=Govind Devji Temple | alt= | url=http://www.govinddevji.net/ | email=
+| address= | lat=26.928830 | long=75.824030 | directions=
+| phone= | tollfree=
+| hours= | price=Free
+| wikipedia=Govind Dev Ji Temple | image=Govind Dev Ji Temple, Jaipur, 20191218 1059 9092.jpg | wikidata=Q5589834
+| lastedit=2026-03-07
+| content=For Vaishnavites, particularly followers of Lord Krishna, this is the most important temple in the world after Vrindavan. Lord Krishna presiding in the temple were brought to Jaipur from Vrindavan during Mughal rein. According to popular legend, Lord Krishna's idol in the temple looks exactly like Krishna's form while his incarnation of Earth. It is at Jainiwas Gardens, Jalebi Chowk, in the same campus as City Palace. The temple was constructed in 1590.
+}}
+* {{see
+| name=Jagat Shiromani Temple | alt= | url=https://www.jagatshiromaniji.com | email=
+| address= | lat=26.988856 | long=75.851183 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Jagat Shiromani Temple, Amer | image=Sri Jagat Siromani ji temple.JPG | wikidata=Q21503605
+| lastedit=2026-03-11
+| content=A 17th-century Hindu temple, and one of the few in India where Meera Bai, the poet-saint of the Bhakti movement, is enshrined alongside Lord Krishna. It is also a site of cultural interest during festivals like Janmashtami, where devotees gather in large numbers for special darshan and bhajans dedicated to Krishna and Meera.
+}}
+* {{see
+| name=Jain Mandir | alt=Shivdas Pura| url= | email=
+| address= | lat=26.923767 | long=75.819993 | directions=15-16 km from Jaipur
+| phone= | tollfree= | fax=
+| hours= | price=
+| content= Jain temple in Shivdaspura, well known as “Bara Padampura”, famous in north India for its very beautiful statue of God Padamprabhu (The 6th Teerthankar for Jains). God is sitting in a crossed leg seating posture. The statue is 0.7 m high and made of pure white stone. It was found while digging for foundation of a house.
+}}
+* {{see
+| name=Moti Dungri Mandir | alt=Pearl Hill | url=https://www.facebook.com/pages/Motie-Dungri-Ganesh-Temple-Jaipur/377718742253504?rf=438916602813648 | email=
+| address=JLN Road | lat=26.894621 | long=75.816740 | directions=city centre
+| phone= | tollfree=
+| hours=Always open | price=
+| wikipedia=Moti Dungri | image=Jaipur - Sri Moti Dungri Ganesh Ji Mandir (2022) - img 01.jpg | wikidata=Q28154167
+| lastedit=2026-03-07
+| content=This temple, dedicated to Lord Ganesha, is the main centre of religion for Jaipur people. Moti Dungri, meaning Pearl Hill, is a small hill that hosts a temple and a palace. It is said that this temple was built before construction of the rest of the city was begun, so as to protect the city.
+}}
+* {{see
+| name=Shri Digamber Jain Atishya Kshetra Mandir, Sanghiji | alt= | url= | email=
+| address=Sanganer | lat=26.815000 | long=75.786111 | directions={{km|16}} from central Jaipur
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Sanghiji | image=Sangheji jain temple,sanganer,jaipur.JPG | wikidata=Q24931166
+| lastedit=2026-03-08
+| content=A popular Jain temple.
+}}
+
+===Monuments===
+
+* {{see
+| name=Gaitore | alt=Gatore | url= | email=
+| address= | lat=26.942865 | long=75.824643 | directions=in the walled city area named Brahmpuri, the foothills of Nahargarh Fort
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=A royal cremation site of the rulers of Jaipur.
+}}
+
+[[File:Jantar Mantar 2009.jpg|thumb|250px|Jantar Mantar]]
+* {{see
+| name=Iswari Minar Swarga Sal | alt= | url= | email=
+| address=Chandpol Bazaar near City Palace | lat=26.923983 | long=75.822642 | directions=look for the tall tower near Tripolia Gate; the entrance is not from the main street, but is around the back of the shops; you can get there from the alley that’s 50 m west of the minaret along Chandpol Bazaar, there's also an entrance near the City Palace, which is 50 m west of Tripolia Gate and 200 m east of the minaret
+| phone= | tollfree=
+| hours= | price=Indian/foreigner: ₹5/10, camera/video: ₹10/20
+| lastedit=2026-03-07
+| content=A minaret with great views of Jaipur. There is an alternative to the minaret that's open 24/7. Just across the other side of the road (Chandpol Bazaar) from the minaret is a shopping complex with stairs up to a rooftop area where you can get basically the same view as from the minaret. To get there, go through the arched gateway almost opposite the minaret, then as soon as you get to the courtyard, look to the left for a metal spiral staircase and keep climbing until you reach the roof, walk around the corridor to the next set of stair and go up another floor until you know you can't go any higher.
+}}
+* {{see
+| name=Jantar Mantar | alt= | url=http://museumsrajasthan.gov.in/monument/jantar-mantar | email=
+| address= | lat=26.924722 | long=75.825000 | directions=very close to the City Palace.
+| phone=+91 141-261-0494 | tollfree=
+| hours=9AM-5PM | price=₹40 for Indians, ₹200 for foreigners
+| wikipedia=Jantar Mantar, Jaipur | image=Jantar Mantar at Jaipur.jpg | wikidata=Q508634
+| lastedit=2026-03-07
+| content=This [[UNESCO World Heritage site|UNESCO world heritage site]] is the largest of five astronomical observatories build by Maharaja Jai Singh during the period 1727-1734 in Northern India. The observatory consists of fourteen major geometric devices (or ''yantra'' in Hindi) for measuring time, predicting eclipses, tracking stars in their orbits, ascertaining the declinations of planets and determining the celestial altitudes etc. There is signage providing elaborate explanations for the use of each device, and guides can be hired to provide much the same information in a more digestible format. Guides' charge is 200 rupees for 4 people. For a better explanation, you can take a guide. The audio guide at the observatory isn't great and doesn't tell you very much more information than the already existent signs. The observatory, the water and the wind palace are free on 18 May.
+}}
+* {{see
+| name=Panna Meena Ka Kund Stepwell | alt= | url= | email=
+| address= | lat=26.991105 | long=75.851229 | directions=near Anokhi Museum and Amber Fort
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=People come here to get water, swim or hang out with their loved ones.
+}}
+
+===Gardens===
+[[File:Rajasthan-Jaipur-Albert-Hall-Museum-cupola-towers-Apr-2004-00.JPG|thumbnail|The Albert Hall Museum is in the Ram Niwas Garden]]
+* {{see
+| name=Ram Niwas Garden | alt= | url= | email=
+| address=exact city centre | lat=26.915300 | long=75.818700 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Ram Niwas Garden | wikidata=Q2770471
+| lastedit=2026-03-07
+| content=Built in 1868 by Maharaja Sawai Ram Singh of Jaipur, this garden contains a bird park, zoo, Ravindra Rang Manch Theatre, art gallery, exhibition ground, gymnasium and several cafes and picnic spots.
+}}
+* {{see
+| name=Sisodia Rani Palace and Garden | alt= | url= | email=
+| address= | lat=26.899269 | long=75.858629 | directions=
+| phone= | tollfree=
+| hours=8AM-8PM | price=₹50/200 for Indians/foreigners
+| wikipedia=Sisodiya Rani Bagh | image=Rani Sisodia Garden.jpg | wikidata=Q7530898
+| lastedit=2026-03-07
+| content=This palace was established by Sawai Jai Singh for his queen Sisodia, rulers of one of the oldest kingdoms of India. There are tiered multi-level gardens with fountains, watercourses and painted pavilions. A double-storeyed palace occupies the top terrace of the garden. The palace has many galleries, pavilions and beautiful murals depicting scenes from the life of lord Krishna.
+}}
+* {{see
+| name=Vidyadhar Garden| alt= | url= | email=
+| address= | lat=26.899791 | long=75.853619 | directions=
+| phone= | tollfree= | fax=
+| hours=9AM-5PM | price=₹50/200 for Indians/foreigners
+|lastedit=2018-10-14| content=The garden is a real treat for those who want to see a fusion of Mughal and Hindu culture.
+}}
+* {{see
+| name=Zoological Garden | alt= | url= | email=
+| address= | lat=26.912236 | long=75.821436 | directions=inside Ram Niwas Bagh
+| phone= | tollfree=
+| hours=9AM-5PM | price=₹10/100 for Indians/foreigners
+| wikipedia=Jaipur Zoo | image=Peacock the beauty.jpg | wikidata=Q15229182
+| lastedit=2026-03-07
+| content=In the serene environment of Ram Niwas Bagh, this garden is prized for its rich flora and fauna.
+}}
+* {{see
+| name=Nahargarh Wildlife Sanctuary | alt= | url= | email=
+| address= | lat=26.999300 | long=75.837400 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Nahargarh Wildlife Sanctuary | wikidata=Q134581467
+| lastedit=2026-03-07
+| content=A wildlife sanctuary on the Aravalli Hills. It is home to species like leopards, sloth bears, wild boars, jackals, hyenas, peacocks, owls, eagles, and various species of snakes and frogs.
+}}
+* {{see
+| name=Jhalana–Amagarh Leopard Conservation Reserve | alt= | url= | email=
+| address= | lat=26.885000 | long=75.850000 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Jhalana Amagarh leopard conservation reserve | wikidata=Q134895939
+| lastedit=2026-03-07
+| content=Another leopard sanctuary on the Jaipur Ridge.
+}}
+* {{see
+| name=Jawahar Circle | alt= | url= | email=
+| address= | lat=26.840400 | long=75.800300 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Jawahar Circle | image=Patrika Gate Jawahar Circle Jaipur 2022-07.jpg | wikidata=Q6165899
+| lastedit=2026-03-29
+| content=A large traffic circle with one of the biggest circular parks in India. Built by the Jaipur Development Authority (JDA), it is one of Jaipur's popular leisure destinations, close to the airport. There are multiple concentric tracks in the park, surrounded by rose gardens. The '''Patrika Gate''' may look like a Rajput-era structure, even though it was built in 2016.
+}}
+
+===Museums===
+
+* {{see
+| name=Anokhi Museum of Hand Printing | alt= | url=https://www.anokhimuseum.com/ | email=
+| address=Kheri Gate, Amber | lat=26.993934 | long=75.850776 | directions=
+| phone=+91 141 2530226 | tollfree=
+| hours=Tue-Sat 10:30AM-5PM; Sun 11AM-4:30PM | price=
+| wikipedia=Anokhi Museum of Hand Printing | image=Anokhi Museum.jpg | wikidata=Q61931254
+| lastedit=2026-03-07
+| content=A beautiful clean museum dedicated to the traditional art of hand block printing textiles, this museum is housed in a restored heritage haveli tucked into the back streets of old Amber. Small cafe (see "Eat"), clean toilets, small shop selling hand printed contemporary wearable clothes and textiles, friendly staff and a printer and block carver demonstrating their crafts every day.
+}}
+* {{see | name=Albert Hall Museum | alt= | url=http://alberthalljaipur.gov.in/ | email= | address=Ramniwas Bag, Adarsh Nagar | lat=26.911800 | long=75.819500 | directions=inside Ram Nivas Garden | phone= | tollfree= | hours=9AM-5:30PM | price=₹40/300 for Indians/foreigners. ₹20/150 for Indian/non-Indian students. Students must carry their student identity cards.Included in the 5-monument ''Composite Ticket'' | wikipedia=Albert Hall Museum | image=Albert Hall museum, Jaipur.jpg | wikidata=Q4710411 | lastedit=2026-03-07 | content=A fine example of Indo-Saracenic architecture, this building was designed by Sir Samuel Swinton Jacob and was opened as public museum in 1887. Maharaja Ram Singh wanted this building to be a town hall, but his successor, Madho Singh II, decided it should be a museum for the art of Jaipur and included as part of the new Ram Nivas Garden. The museum has a rich collection of artefacts like paintings, carpets, ivory, stone, metal sculptures and colourful crystal works. It is named after King Edward VII (Albert Edward), during whose visit to the city as the Prince of Wales, its foundation stone was laid on 6 February 1876.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{see
+| name=Amrapali Museum | alt= | url=https://amrapalimuseum.com/ | email=
+| address=Ashok Marg | lat=26.915243 | long=75.801425 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Amrapali Museum | image=AMRAPALI MUSEUM, JAIPUR.jpg | wikidata=Q117473179
+| lastedit=2026-03-07
+| content=A jewellery museum, with a collection of 4000 objects. Over 800 objects are displayed over two floors while the remaining objects are kept in visual storage. The museum has fine jewellery, hand-crafted antiques, and exquisite curios to showcase the craftsmanship and rich tradition of Indian jewellery. Several different types of Indian jewellery at the museum constitute a visual representation of history of art and process of jewellery making.[2] The collection ranges from tribal jewellery, in wood and metal, to silver and gold pieces. It is an extensive collection that shows how the traditional craftsmanship has impacted modern and contemporary design sensibilities.
+}}
+
+=== Other ===
+* {{see
+| name=Statue Circle | alt= | url= | email=
+| address=C-Scheme, Ashok Nagar | lat=26.9075 | long=75.8056 | directions=intersection of Bhagwan Das Rd and Prithviraj Rd
+| phone= | tollfree=
+| hours= | price=
+| lastedit=2015-03-22
+| content=Statue Circle is exactly what it sounds like: a roundabout that contains a statue that is beautifully lit up at night. It is the life-size statue of the Great Ruler and Founder of Jaipur, Maharaja Sawai Jai Singh II
+}}
+* {{see
+| name=Vidhan Bhavan | alt= | url= | email=
+| address=Jyoti Nagar | lat=26.892171 | long=75.797690 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Vidhan Bhavan, Jaipur | wikidata=Q7285820
+| lastedit=2026-03-07
+| content=The seat of the Rajasthan Legislative Assembly (Vidhan Sabha). The building was built in 1994-2001 to replace the Sawai Man Singh Town Hall as the seat of the legislature. The exterior features jharokhas, chhatris, Kamanis, baradaris, arches, todis, etc., all examples of traditional Rajasthani architecture.
+}}
+
+==Do==
+[[File:Amber sound and light show at Jaipur.jpg|thumb|240 px|'''The Amber''' sound and light show]]
+* {{do
+| name=Amber Fort Sound and Light Show | url= | email=sel.amber@ids.co.in
+| address=Lower Amber Fort | lat=26.9870 | long=75.8512 | directions=
+| phone=+91 14 1270 9162 | tollfree= | fax=
+| hours=7-8PM | price=₹200
+| content=Experience the history, culture and life of Amber through this spectacular show. Amitabh Bachhan narrates the story of Rajasthani kings with a script written by Gulzar. Don't forget the mosquito repellent. The light show can be watched from outside the fort, but the sound won't be audible from there. There is also a sound and light show at Jantar Mantar for ₹100.
+}}
+* '''Cricket:''' {{do
+| name=Sawai Mansingh Stadium | alt= | url= | email=
+| address=Lalkothi | lat=26.894031 | long=75.803225 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Sawai Mansingh Stadium | image=Sawai-Mansingh-Stadium-Jaipur.jpg | wikidata=Q7428548
+| lastedit=2026-03-07
+| content=With a capacity of 30,000, this hosts the Rajasthan team and Rajathan Royals in IPL.
+}}
+* {{do | name=B.M. Birla Auditorium and Conference Hall | alt= | url=http://www.bisr.res.in/audi/auditorium.php | email=seemachopra25@yahoo.com | address=Birla Institute of Scientific Research, Statue Circle | lat=26.9060 | long=75.8061 | directions= | phone=+91-141-2385224 | tollfree= | hours= | price= | content=These are at the heart of Jaipur. This auditorium is spread over 9.8 acres and includes a computer centre, interactive science museum, an information processing centre, library, a processing planetarium, eight research divisions, a dissemination cell and an auditorium. The auditorium has a seating capacity of 1,350 and is among the largest in India. This auditorium is built up to international conference standards. However, people visiting Jaipur for leisure are likely to be most interested in the [http://www.bisr.res.in/planetarium.php Planetarium] (all shows in Hindi) or [http://www.bisr.res.in/museum.php Science Museum] (under renovation as of November 2015) that are part of the complex.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{do
+| name=Rajmandir Cinema | alt= | url=http://rajmandircinema.com/ | email=
+| address=C-16, Panch Batti, Bhagwan Das Rd, C-Scheme | lat=26.9146 | long=75.8098 | directions=
+| phone=+91-141-2374694, +91-141-2379372 | tollfree=
+| hours= | price=
+| content=An experience in itself, and another "don't miss". Once known as the best cinema India, and still the best in Rajasthan, it offers an overwhelming experience. From the pushing, shoving, and general chaos in the ticket queue, to an audience that laughs, cries, cheers, claps, and consistently talks through the entire film, the Rajmandir provides an insight into Rajasthani culture. The films can be interesting; ''Masala'' movies are action, drama, mystery, suspense, and epics all wrapped into one single film, teeming with dances and obligatory wet sari scenes, and unabashedly lifting generous amounts of plot devices from Western films. The theatre-goers are very friendly and genuinely curious about overseas visitors who come to the Raj. Don't be put off by "House Full" notices at the entrance. The box office opens again a nominal 45 minutes before the next performance, and there are usually tickets available. Box seats at ₹120 go first, so it's worth going early to avoid disappointment. Shows at 12:30PM, 3:30PM, 6:30PM and 9:30PM. A great place to meet locals, with the nearby McDonald's as a central congregation spot.
+}}
+* {{do
+| name=Heiwa Heaven The Resort | alt=Heiwa Heaven | url=https://www.heiwaheaven.com/ | email=info@heiwaheaven.com
+| address=Jaisinghpura Khor, Jamdoli Chauraha, Agra Rd | lat= | long= | directions=
+| phone=+91 9828844474 | tollfree=
+| hours= | price=
+| lastedit=2017-05-19
+| content=Heiwa Heaven is a Jaipur-based luxury resort that hosts parties and destination weddings.
+}}
+
+===Parks===
+* {{do
+| name=Central Park | alt= | url= | email=
+| address= | lat=26.904008 | long=75.808915 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Central Park, Jaipur | wikidata=Q16247328
+| lastedit=2026-03-07
+| content=The largest park in Jaipur, at the middle of the city. A big lush green beautiful garden and Rambagh Polo Ground and golf club nearby makes it an enjoyable place. The park also has a {{km|4}} long jogging and walking track. A number of migratory and native birds visit the park during the year.  Furthermore, there's a {{ft|269}} tall flag of India flying at the middle, one of the largest in India.
+}}
+* {{do
+| name=Nevta Dam | alt= | url= | email=
+| address= | lat=26.804083 | long=75.682250 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Nevta Dam | image=Nevta-dam1.webp | wikidata=Q108439897
+| lastedit=2026-03-07
+| content=A popular destination among bird enthusiasts, with about 150 bird species flock around the eastern side of the dam every year, including the uncommon lesser whistling-duck and the widespread eastern cattle egret.
+}}
+
+===Nearby===
+*{{do | name=Chokhi Dhani | alt= | url=https://chokhidhaniethnicvillage.hotvel.com | email=cdrajasthani@chokhidhani.com | address=12 Miles Tonk Road, Via Vatika | lat=26.758 | long=75.839 | directions= | phone=+91-141-516 5000, +91-141-516 5015, +91-9667222203 | tollfree= | hours=The restaurants are open from 5-11PM | price=Traditional Rajasthani dining: Adult: ₹700; Kids up to 3.5 feet high: ₹350; AC Royal Rajasthani Dining: Adult: ₹900; Kids up to 3.5 feet high: ₹500; Multicuisine buffet: Adult: ₹950; Children up to 1 m tall: ₹650. Rooms: ₹5999-34999/night per double room | lastedit=2016-07-24 | content=Around 18 km from Central Jaipur on the Jaipur-[[Tonk]] highway, Chokhi Dhani (''Fine Hamlet'' in Rajasthani dialect) is a kind of virtual village and also a 5-star resort. There are lodging facilities available, but the real attraction is the evening fun-fairs. There are two excellent places to enjoy Rajasthani food served in the traditional mode at their resort. Chokhi Dhani a.k.a. Lalten Restaurant is a more popular place because it is on the main road near the airport and also has other attractions, such as horseback riding, camel riding, bullock cart rides, a maze, boating and kathputli (puppet) shows. You can also watch live folk dances and listen to live folk music for free. It gives the visitor a glimpse of culture from different parts of Rajasthan, and could be nice if you will not have time to see much of Rajasthan yourself. It opens at 5PM, and be sure to get there early as many of the sites are difficult to see when it gets dark. It's a 30-min rickshaw ride from Central Jaipur, or you can go there by bus or taxi, but you are best off making sure you have a ride back.<br />Consider buying the pass for AC hall, because the outdoor seating is a self-served buffet, while in the AC Dining you'll be served food. This makes a massive difference when there are too many people at the restaurant, as the restaurant is unable to keep up with the demand for buffet food.<br />If you would prefer to sleep at the resort, [https://chokhidhani.com/ethnic-resort-jaipur/ have a look at their accommodation]. Avoid going there during the rainy season.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+
+[[File:Gauri's procession commencing from the Zanani-Deodhi of the City Palace.jpg|thumbnail|Gauri's procession]]
+
+===Festivals===
+*The '''Gangaur Festival''' of Jaipur is well known in India. It starts on the day after Holi (March or April) and lasts for 18 days. In Jaipur, a sweet dish called a ghewar is characteristic of the Gangaur festival. People buy ghewar to eat and distribute among their friends and relatives. The celebration is dedicated to the God Shiva and his consort, the Goddess Parvati. A procession with the image of Gauri commences from the Zanani-Deodhi of the City Palace. It then passes through Tripolia Bazaar, Chhoti Chaupar, Gangauri Bazaar, Chaugan stadium and finally converges near the Talkatora.
+
+==Learn==
+
+* {{listing
+| name=Dhamma Thali Vipassana Meditation Centre | alt= | url=http://www.thali.dhamma.org/ | email=
+| address=There are 8 locations in Jaipur, which you can see [http://www.thali.dhamma.org/courses.shtml here], along with contact information of instructors | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| lastedit=2015-03-21
+| content=1- to 45-day meditation courses (10-day residential courses are given for new students) run for a donation.
+}}
+* {{listing
+| name=Madhavanand Girls College | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone=+91 141 2200317 | tollfree= | fax=
+| hours= | price=
+| lastedit=2015-03-21
+| content=Free hatha yoga courses from 6-7AM.
+}}
+* {{listing
+| name=Maharaja Sawai Mansingh Sangeet Mahavidyalaya | alt= | url=http://www.msmsvidyalaya.in/ | email=msmsv@bsnl.in
+| address=Sawai Ram Singh Road | lat=26.8976 | long=75.8120 | directions=
+| phone=+91 141 2560193 | tollfree= | fax=
+| hours=Music lessons 8-11AM. Dance lessons, cultural exchange program, volunteer program and elephant care program, 4-8PM | price=Tuition started from ₹500/month a few years ago; their website gives no pricing, so contact them for further information
+| lastedit=2015-03-21
+| content=
+}}
+* {{listing
+| name=Nad Sadhna | alt= | url=http://nadsadhna.com | email=nadsadhna@yahoo.com
+| address=E-122(A) Kataria Colony, Ram Nagar Extension | lat=26.9053 | long=75.7712 | directions=
+| phone=+91-141-2295153, +91-9414461059 (mobile) | tollfree=
+| hours= | price=
+| lastedit=2026-03-07
+| content=An institute of Rajasthani music that holds group classes for vocals, guitars, synthesiser, tabla, sitar, flute, mouthorgan, dholak and dance. Tablas and sitars can be provided to students; other instruments must be brought by students to the class.
+}}
+
+==Buy==
+[[File:Flower Stall (6652759267).jpg|thumbnail|Flower stall]]
+Nothing is 'fixed price' in Jaipur, even in the government (RTDC) approved shops and malls. There are a few RTDC approved shops along "Amer Road" claiming to be government-owned and 'fixed price', but beware: they are frequently overpriced by as much as three times. Almost everything, from food to transportation to handicrafts, even accommodation can be bargained down to as much as a 60% discount off the quoted price. The lowest rates will be found in the bazaars of Bapu & Johari. Even here, keep inquiring in several shops as each one will have a different price for the same item. Don't be ashamed to spend an hour or more in each shop with the friendly shop owners sharing stories over masala chai as you look at their goods. While they are doing their best to run a business, do not overlook the genuinely hospitable culture of Rajasthani people.
+
+Jaipur has tens of bazaars of different sizes and specialising in different products. Expect a brilliant, colourful explosion of flowers, elephants, ox carts, and wares; a complete assault on the senses. Travellers would smell the deep aroma of spices in canvas bags, the fetid smell of animals and open sewers, the sweet waft of tea, and the crusty acrid burn of dust and exhaust. There are different specialist zones, whether it's food, flowers, textiles, carved statues or plumbing. It is chaotic and noisy, people may stare if you are a Westerner, and anybody who has something to sell will try to sell it to you, repeatedly. Watch cobras dance out of their wicker baskets, and don't be too surprised if the snake charmer slaps his cobra for having a wayward eye. Be prepared to be asked for money if you plan to take photographs of snake-charmers and beggars. While you should always be wary, be sure not to completely close yourself out to the locals as one of the highlights of Rajasthan is the chance to interact with the friendly people.
+* {{buy
+| name=Bapu Bazaar and Nehru bazaar | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| lastedit=2015-04-20
+| content= Bapu and Nehru bazaars are for budget and traditional shoppers. They are popular and chaotic bazaars selling many different items ranging from handicrafts to western outfits.
+}}
+* {{buy
+| name=Johari Bazaar and Chameliwala Market | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| lastedit=2015-04-20
+| content=Johari bazaar and Chameliwala Market both best known as jewellery bazaars. There are hundreds of shops lined up in each bazaar selling jewellery of all types. Local jewellery along with authentic gems and stones can also be purchased.
+}}
+* Jaipur also has other markets like Civil Lines Market and MI Road and nearby markets. It also has a few malls like Crystal Palm Shopping Mall, Gaurav Towers, MGF Metropolitan Mall, Pink Square Mall, Triton Mall and World Trade Park.
+
+===Jewels===
+Jaipur is famous for its many jewel merchants where you can get great deals on semi-precious gems such as turquoise, lapis, tiger eye and the star ruby (a gem found only in India that is distinctive for the 6-pointed star it shines under natural light).
+
+===Rajais===
+Jaipur is famous for its 'rajais', a type of light quilt stuffed with cotton. You can get colourful & soft `Shaneel ki Rajai' in a velvet finish. These are quiet warm, soft and long lasting. You can shop in the main market area. But remember to bargain. To be confident of quality, and are willing to pay a little more, visit government stores for rajais.
+
+==Eat==
+[[File:Pakoras in Jaipur.jpg|thumbnail|Pakoras, snacks of fried chickpea batter]]
+<!--Based on Delhi and some other Indian guides: Budget for under 200 ₹, Mid-range for up to 800 ₹, Splurge above 800 ₹ -->
+
+===Budget===
+
+====Sweet====
+* {{eat
+| name=Gangaur Sweets | url= | email=
+| address=J-32, Subash Marg, C-Scheme | lat=26.9077 | long=75.7990 | directions=
+| phone=+91-141-382-835 | tollfree= | fax=
+| hours= | price=₹180-580 per order
+| content= Sweets for chamcham, also baked sweets and crispy samosas.
+}}
+* {{eat
+| name=Jal Mahal | alt= | url=https://www.facebook.com/jalmahal.icecreamcreations/ | email=info@jalmahalicecreamparlour.com
+| address=85, MI Road | lat=26.916 | long=75.8102 | directions=Near Panch Batti
+| phone=+91-141-2373520 | tollfree=
+| hours= | price=
+| lastedit=2015-03-22
+| content=A popular ice-cream parlor on MI Rd. An assortment of ice cream shakes, and some indigenous ice cream flavours. Excellent after a hearty meal at one of the MI Rd restaurants.
+}}
+* {{eat
+| name=Zolocrust | alt= | url= | email=
+| address=Hotel Clarks Amer, Jawaharlal Nehru Marg, Near Malviya Nagar | lat= | long= | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikidata=
+| lastedit=
+| content=The gourmet bakery and Italian restaurant is operated by chefs of Hotel Clarks Amer and serves exquisite bakery items, it also serves vegan and vegetarian food.
+}}
+
+====Savoury====
+* {{eat
+| name=Anokhi Cafe | url=https://www.facebook.com/AnokhiCafe | email=
+| address= 2nd Floor, KK Square, C-11 Prithviraj Road |lat=26.9110 | long=75.7980 | directions=
+| phone=+91 141 400 7245 | tollfree= | fax=
+| hours= | price=Salads: ₹120-200; sandwiches and savoury dishes: ₹150-300; desserts: ₹80-230; beverages: ₹25-250
+| content=Mostly organic non-Indian-style ("international flavour") home-style cakes, freshly prepared sandwiches, pastries, savoury snacks plus organic coffee and a selection of good teas. Quiet, relaxing, good value for money, situated outside the Anokhi shop (see Anokhi Museum of Hand Printing listing in "See").
+}}
+*{{eat
+| name=Ambrosia | url=https://www.facebook.com/pages/Ambrosia/212615442121032 | email=
+| address=In the Hotel Ramsingh Palace, B 2, Hathi Babau Ka Bagh, Kanti Nagar, Banipark |lat=26.9231 | long=75.7986
+| directions=Right next to Statue Circle
+| phone=+91 141 3153900 | tollfree= | fax=
+| hours=Open 24 hours | price=
+| content=Serving vegetarian and vegan, Chinese food and barbecue atop a 100-foot-high building providing a breathtaking view of the city.
+}}
+* {{eat
+| name=Old Take Away | alt= | url= | email=
+| address=146, Subhash Corner, MI Roa | lat=26.9162 | long=75.8081 | directions=
+| phone=+91 9828101014 | tollfree= | fax=
+| hours= | price=₹130-400 for main dishes
+| lastedit=2015-04-18
+| content=Various chicken and mutton dishes for take-away.
+}}
+* {{eat
+| name=Peacock Rooftop Restaurant | alt= | url=https://hotelpearlpalace.com/wordpress/peacock-rooftop-restaurant | email=
+| address=51, Hari Kishan Somani Marg | lat=26.9160 | long=75.7956 | directions=at Hotel Pearl Palace
+| phone=+91 94 14 236323 | tollfree= | fax=
+| hours=Daily 7:30AM-11:30PM | price=Soups and salads: ₹95-195; Tandoori starters: ₹245-495; Vegetarian mains: ₹185-325; Non-veg mains: ₹295-615; Continental cuisine: ₹295-395; etc
+| lastedit=2015-04-18
+| content=A rooftop restaurant serving Indian, Western and Chinese food. Fast service and good value.
+}}
+* {{eat|name=Shrinat Lassiwala|alt=|url=|email=|address=Irza Ismail Road|lat=26.916487|long=75.811199|directions=|phone=|tollfree=|fax=|hours=|price=₹ 50-100 for snacks, ₹ 80-150 for lassis|lastedit=2025-10-19|content=Simple place for lassis, snacks and breakfast. Claiming to be the oldest lasso place in Jaipur.}}
+* {{eat
+| name=Rawat Mishthan Bhandar | alt= | url= | email=
+| address=Opposite Polo Victory Cinema, Station Road, Sindhi Camp | lat=26.9213 | long=75.7952 | directions=Very close to railway station and bus stand
+| phone=+91-141-236-7460 | tollfree=
+| hours= | price=Nothing on the menu costs more than ₹250, including thalis, except for a special ₹450 tasting menu
+| lastedit=2015-03-22
+| content=Do not miss the famous Pyaz ki Kachori, a spicy onion dish. Also, the ghewar and mawa kachori is famous.
+}}
+
+===Mid-range===
+[[File:Laal-Maans.jpg|thumbnail|Laal-red mutton curry-is a spicy specialty of Rajasthan]]
+
+* {{eat
+| name=Apno Gaon | alt= | url= | email=
+| address=14, New Loha Mandi, Sikar Road, Vishwakarma Industrial Area | lat=27.0092 | long=75.7633 | directions=
+| phone=+91 941 334 3477 | tollfree= | fax=
+| hours=11AM-11PM | price=₹330 for lunch or dinner thali
+| lastedit=2015-03-22
+| content=Vegetarian food, including fresh vegetables and fruits. Slightly away from the main city: One has to go on a bumpy ride to reach there.
+}}
+* {{eat
+| name=Four Seasons Restaurant | alt= | url=https://www.facebook.com/fourseasonsjaipur?rf=171669992900753#_=_ | email=
+| address=D-43A, Subhash Marg, C Scheme |lat=26.9116 | long=75.8016| directions=
+| phone=+91 141 237 5221 | tollfree= | fax=
+| hours=11AM-11:30PM | price=Most main dishes cost ₹100-200; Thalis: ₹250-300
+| lastedit=2015-04-18
+| content=Indian and Chinese food, among the most popular vegetarian restaurants in Jaipur.
+}}
+* {{eat
+| name=Handi Restaurant | alt= | url=http://handirestaurant.com/ | email=
+| address=Maya Mansion, Opp GPO, MI Rd | lat=26.9170 | long=75.8134 | directions=
+| phone=+91 141 237 2275 | tollfree= | fax=
+| hours=noon-3:30PM, 7-11PM | price=₹171-562 for mains dishes.
+| lastedit=2015-04-18
+| content=Specialising in meat dishes; chicken, mutton, kebab, tandoori and the super spicy Rajasthani speciality lal maas.
+}}
+* {{eat | name=Little Italy | alt= | url=http://littleitaly.in/restaurant/jaipur_main.html | email= | address=C/11, K.K. Square, Prithviraj Marg, C-Scheme | lat=26.9107 | long=75.7986 | directions= | phone=+91 141 402 3444 | tollfree= | fax= | hours=noon to 11:30PM | price=pizzas and pastas are mostly in the ₹300-500 range | lastedit=2015-04-18 | content=Part of a chain with restaurants around India and some other Asian countries, as the name reveals, this is a place to go to for Italian food. Wide selection of pizza, pasta and other typical Italian food, also some Mexican dishes. Large range of wines.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+*{{eat
+| name=LMB | alt= | url=http://www.hotellmb.com/restaurant.aspx | email=
+| address=LMB Hotel & Restaurant, 100 Johari Bazaar | lat=26.9196 | long=75.8256 | directions=
+| phone= | tollfree= | fax=
+| hours=8AM-11PM | price=Snacks, sandwiches, pizza: ₹50-310; breakfasts are mostly ₹130-280; lunch and dinner mains: ₹190-430; sweets: ₹60-200
+| lastedit=2015-02-24
+| content=Good mid-range north Indian vegetarian restaurant. The restaurant sells good sweets and chat, Indian sweet and savory snacks, and is most famous for its Aloo ki Tikiya and Paneer Ghewar.
+}}
+* {{eat
+| name=Loharu House | alt= | url= | email=
+| address= |lat=26.9070 | long=75.7831 | directions=
+| phone=+91-141-222-5251, +91-141-222-5945 | tollfree= | fax=
+| hours= | price=
+| lastedit=2015-03-22
+| content=This is the house of a Royal Family in Civil Lines. Primarily a hotel, but they also serve food. You can call in advance and request a special dinner. Otherwise, dinners are served for in-house guests.
+}}
+* {{eat
+| name=Mamu's Infusion | alt= | url= | email=
+| address=101, 1st Floor, Mangalam Ambition Tower, Subhash Marg, C Scheme |lat=26.9098 | long=75.7957 | directions=
+| phone=+91 141 5108290 | tollfree= | fax=
+| hours=11AM-11PM | price=Starters: ₹180-425; soup: ₹170-190; salad: ₹210-295; pizza: ₹370-450; pasta: ₹350-475; risotto: ₹320-430; Mexican items: ₹190-350
+| lastedit=2015-04-18
+| content=Serves Indian, Italian, Mexican, Chinese, Thai and Middle Eastern dishes. Quirky decor, large servings and friendly staff.
+}}
+* {{eat
+| name=Natraj | alt= | url=https://www.facebook.com/Natraj-Restaurant-Jaipur-943481692408153/ | email=natrajrestaurant@rediffmail.com
+| address=Panch Batti, M.I. Road | lat=26.91625 | long=75.81126 | directions=
+| phone=+91 141-237-5804 | tollfree= | fax=
+| hours= | price=Thalis are ₹200-450
+| lastedit=2015-03-22
+| content=Vegetarian, speciality is the Rajasthani thali. Credit cards are accepted and they do not serve alcohol. They also have a mithai (sweets) shop.
+}}
+* {{eat
+| name=Okra | alt= | url= | email=
+| address=Ashram Marg, Jawahar Circle | lat=26.8496 | long=75.7951 | directions=at Jaipur Marriott Hotel
+| phone=+91 141 4567777 | tollfree=
+| hours= | price=Appetisers, soups, salads, sandwiches, pasta, pizza, risotto: ₹225-535; Western mains: ₹575-1675; Indian and other Asian mains: ₹210-695
+| lastedit=2026-03-07
+| content=Both a large buffet and à la carte. Reservations are required.
+}}
+* {{eat
+| name=Zodiac | alt= | url= | email=
+| address=Fortune Park Bella Casa, Cityplex, 1, Ashram Marg, Tonk Road | lat=26.90237 | long=75.79386 | directions=in the MGF Metropolitan Mall
+| phone=+91 141 2720532 | tollfree= | fax=
+| hours=24 hr | price=Mains: ₹225-450
+| lastedit=2015-04-18
+| content=A buffet restaurant with North Indian dishes.
+}}
+
+===Splurge===
+[[File:Rajasthanthali.jpg|thumbnail|A Rajasthani thali ]]
+* {{eat
+| name=1135 AD Amber | alt= | url=https://www.facebook.com/1135adamber/ | email=headoperations1135ad@gmail.com
+| address=Amer Road | lat=26.9857 | long=75.8506 | directions=Amber Fort
+| phone=+91 98290 37170 | tollfree= | fax=
+| hours=11AM-11PM | price=Mains: ₹425-1,500
+| lastedit=2015-04-18
+| content=Upscale restaurant in the Amber Fort complex. They serve traditional Rajasthani cuisine in royally decorated dining rooms.
+}}
+* {{eat | name=Cinnamon | alt= | url=http://www.tajhotels.com/food-and-wine/jai-mahal-palace-jaipur/cinnamon/default.html | email= | address=Jacob Road, Civil Lines, | lat=26.9117 | long=75.7851 | directions=at Jai Mahal Palace | phone=+91 141 222 3636 | tollfree= | fax= | hours=12:30PM-3PM, 7-11PM | price=Approximately ₹3,000 for 2 people | lastedit=2015-04-18 | content=Northern Indian cuisine in a romantic setting, however they are reportedly a bit overpriced.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{eat
+| name=Niros | alt= | url=http://www.nirosindia.com/ | email=nirosindia@gmail.com
+| address=319, MI Rd, Ashok Nagar | lat=26.9165 | long=75.8112 | directions=
+| phone=+91 141 221 8520 | tollfree=
+| hours= | price=Mains: ₹260-770
+| lastedit=2015-03-22
+| content=Niros is a 60-year-old restaurant serving mostly Indian and Indo-Chinese dishes. Opinions are divided between those who laud the restaurant and others who consider it overpriced and more hype than quality.
+}}
+* {{eat
+| name=Steam | alt= | url= | email=
+| address= | lat=26.8960 | long=75.8077 | directions=at Taj Rambagh palace
+| phone=+91 141 2211919 | tollfree= | fax=
+| hours=7-11:45PM | price=₹1,400 per person
+| lastedit=2015-04-18
+| content=A train turned into an Italian restaurant, on the grounds of the Taj Rambagh palace. Popular among the upper class of Jaipur, they are also famous for their pizzas.
+}}
+* {{eat
+| name=Virasat Heritage Restaurant | alt= | url=https://virasatjaipur.com | email=info@virasatjaipur.com
+| address=Delhi Road, Near Sai Baba Temple, Kukas | lat=27.051171 | long=75.909170 | directions=google
+| phone=+91 95877 77817 | tollfree=
+| hours=11am-11pm | price=₹3000 per person
+| lastedit=2026-08-24
+| content=Offers traditional Rajasthani and Marwari cuisine in a heritage-inspired setting and features several dining concepts, including royal-style and contemporary venues, along with facilities for weddings and other celebrations.
+}}
+
+In addition to these listings, see the "[[#Do|Do]]" listing for '''Chokhi Dhani'''.
+
+==Drink==
+=== Coffee ===
+*{{Drink|name=Step Out Cafe|url=https://www.stepoutcafe.in/|address=P 14, Sahdev Marg, Near Secretariat, C Scheme, Ashok Nagar|phone=+91 86192 46464|hours=7:30AM-10PM|content=Bright and airy. Secluded garden seating. Excellent coffee. Mouth-watering desserts. Lebanese, Mexican, Italian Cuisine. Wide-rage of vegan and gluten-free options.}}
+
+===Alcohol===
+* {{drink
+| name=Amigos Bar & Discoteque | alt= | url= | email=
+| address=Church Road, MI Road |lat=26.9179 | long=75.8000 | directions=at Hotel OM Tower
+| phone=+91 141 404 6666 | tollfree= | fax=
+| hours=noon to 4:30PM, 7PM to midnight | price=
+| lastedit=2015-04-19
+| content=Mexico-themed bar at the 9th floor of the OM Tower hotel, in the adjoining room there's a dance floor. Apparently a wider range of beverages and cocktails than at restaurants.
+}}
+* {{drink
+| name=Colorbar | alt= | url=https://www.radissonhotels.com/en-us/hotels/radisson-blu-jaipur/restaurant-bar | email=colorbar@rdjaipur.com
+| address=Radisson Blu, Plot 5 & 6, Airport Plaza,Tonk Road, Durgapura | lat=26.8518 | long=75.7956 | directions=
+| phone=+91 141 5198845 | tollfree=
+| hours=8-11PM | price=
+| lastedit=2015-04-19
+| content=On the top of the roof of Radission Blu Airport hotel, with nice views of the planes landing and taking off. Barbecue, pool and interesting luminescent chairs and tables.
+}}
+
+* {{drink
+| name=District 9 Lounge | alt= | url=https://www.facebook.com/District9lounge/ | email=
+| address=E-20, Prem Plaza, Girdhar Marg, Opposite Reliance Fresh | lat=26.8493 | long=75.8078 | directions=
+| phone=+91 141 2553903 | tollfree= | fax=
+| hours=noon-11PM | price=₹100-200 for a pint, food ₹150-250
+| lastedit=2015-04-19
+| content=Rooftop and indoor seating. More of a restaurant than a bar, with dishes from all over the world ranging from spring rolls to pizzas and fajitas to burritos.
+}}
+*{{drink
+| name=Drop Zone Lounge Bar | url= | email=
+| address=14/82 & 83, Niti Nagar, Opposite Capt Amit Bhardwaj Petrol Pump, Malviya Nagar | lat=26.8496 | long=75.8093 | directions=
+| phone=+91 141 2723594, +91 141 3155220 | tollfree= | fax=
+| hours=11AM to 11PM | price=Approx ₹600 for two (without alcohol), VAT extra
+| content=A bar with a pleasant rooftop seating with fantastic views, and they serve food as well.
+}}
+*{{drink
+| name=Henry’s – The Pub | url=https://www.facebook.com/pages/Henrys-Park-Prime-Jaipur/147076938737915 | email=ppj@parkprime.in
+| address=Park Prime Hotel, Prithviraj road, Near Statue Circle |lat=26.9052 | long=75.8124 | directions=
+| phone=+91 141 236 0202 | tollfree= | fax=
+| hours=noon-11:30PM | price=
+| content=Cozy pub in the basement of the Prime Park Hotel, reportedly great for an evening out with your friends. Many different snacks and cocktails. On the downside some guests find the service is a bit slow.
+}}
+* {{drink
+| name=Skyfall By Replay | alt= | url=https://www.facebook.com/skyfalljaipur/ | email=
+| address=SB-57, Riddhi Tower, 5th Floor | lat=26.89262 | long=75.80701 | directions=Opposite SMS Stadium
+| phone=+91 141 403 1026 | tollfree=
+| hours=11AM to midnight | price=
+| lastedit=2015-04-19
+| content=Bar, restaurant and lounge with Mexican and Italian cuisine. Different sitting areas, which makes it a good place for private events.
+}}
+
+===Night clubs===
+[[File:Dance, Traditional (7438763154).jpg|thumbnail|Traditional dance performance]]
+
+* {{drink
+| name=3D's Restro Lounge | alt= | url=https://www.facebook.com/3DSRestroLounge/ | email=3drestrolounge@gmail.com
+| address=A2 Corporate Tower, Near Jawahar Circle | lat=26.8432 | long=75.8025 | directions=
+| phone=+91 9166048000 | tollfree= | fax=
+| hours=11AM-11PM | price=
+| lastedit=2015-04-19
+| content=A lounge bar with two restaurants (fine dining and casual). A good place to hang out with your friends, and fairly popular among students.
+}}
+* {{drink
+| name=Blackout | alt= | url=https://www.facebook.com/blackoutjaipur | email=
+| address=9th floor, Golden Oak Hotel, Landmark Building, Ahinsa Circle, C Scheme | lat=26.9139 | long=75.8056 | directions=at Golden Oak Hotel
+| phone=+91 96801 67016 | tollfree= | fax=
+| hours=11AMto midnight | price=
+| lastedit=2015-04-19
+| content=Bar and nightclub popular with the party crowd, though their food is apparently not very good. Great views of the city from the rooftop lounge.
+}}
+* {{drink
+| name=Club Seven | alt= | url=https://www.facebook.com/pages/CLUB-SEVEN/395634490599614 | email=
+| address=The Byke Grassfield Resort, Kishan Nagar | lat=26.8918 | long=75.7576 | directions=near Bansal Hospital
+| phone=+91 9549876525 | tollfree=
+| hours= | price=
+| lastedit=2015-04-19
+| content=A nightclub with electronic music and different events every few weeks at the Byke Grassfield Resort, some 6-7 km southwest of the city centre.
+}}
+* {{drink
+| name=House of People | alt=HOP | url=https://www.zomato.com/jaipur/house-of-people-bais-godam | email=
+| address=Hotel Las Vegas, A1, Sehkar Marg, Bais Godam | lat= | long= | directions=
+| phone=+91 141 3391479 | tollfree= | fax=
+| hours=11AM-1PM | price=
+| lastedit=2017-04-11
+| content=House of People is a nightclub offering a wide variety of drinks and an amazing lounge to hang out. A pint of beer would cost about ₹250. It also attracts good gentry in general.
+}}
+
+==Sleep==
+{{sleeppricerange|Under ₹3,000|₹3,000–6,000|Over ₹6,000}}
+===Budget===
+Jaipur being a prime destination for the tourists of all ages, both international and domestic, has a plethora of budget accommodation options. Almost all of the pan-Indian hostel chains are present in the city, including [https://www.zostel.com/zostel/jaipur/ Zostel], [https://moustachescapes.com/ Moustache], [https://www.backpackerpanda.com/ Backpacker Panda], [http://www.roadhousehostels.com/ Roadhouse] and others. These places are generally dominated by young backpackers. Homestays and guest houses that are hosted by local residents and offer to give you an authentic experience from interiors, to ambiance, to the food they serve. Try to find a place near the Pink City, or Hawa Mahal.
+* {{sleep
+| name=Atithi Guest House |alt=| url=http://www.atithijaipur.com/ | email=atithijaipur@hotmail.com
+| address=1 Park House Scheme | lat=26.9202 | long=75.7976 | directions=Opposite All India Radio, 2 blocks from M.I. Road
+| phone=+91 141 237-8679, +91 141 237-9496 | tollfree= | fax=
+| checkin= | checkout=noon
+| price=Standard Room: ₹1,000 single occupancy; ₹1,100 double occupancy; Large Room: ₹1,100 - 1,200 single; ₹1,200 - 1,300 double; Air-Conditioned Room: ₹1,400 single; ₹1,600 double; Extra bed: ₹350
+|lastedit=2016-07-24| content=A nice, modern and very clean hotel a few minutes from the Pink City. Has a simple restaurant, laundry service, Wi-Fi (check on current rates, which are not posted on their site). Be careful of rickshaw/taxi drivers as they don't get a commission here so may try to bring you somewhere else.
+| hours= }}
+* {{sleep
+| name=Chit Chat Palace | alt= | url=http://www.chitchatrestaurantandguesthouse.com/ | email=chitchat07@hotmail.com
+| address=D-160 Kabir Marg, Bani Park | lat=26.9255 | long=75.7908 | directions=
+| phone=+91-141-2201-899, +91-141-2202-843 | tollfree= | fax=
+| price=Standard double with fan and hot/cold shower: ₹1,500; Family room: ₹2,000 | checkin= | checkout=
+| content=Airport/rail station/bus station pick up available, nice restaurant.
+}}
+* {{sleep
+| name=Hotel Kalyan | alt= | url=https://www.hotelkalyan.com/ | email=hotelkalyan@yahoo.co.in
+| address=Hathroi Fort, Ajmer Rd | lat=26.912416 | long=75.787288 | directions=1 km from railway station
+| phone=+91-141-2368355, +91-9314501591 | tollfree= | fax=+91-141-4015919
+| checkin=noon | checkout=noon | price=₹850-950 for non-air-con double room; ₹1,200-2,595 for air-con double room; bigger rooms are available for up to 4 guests
+| content=2-star hotel with a quiet and relaxing atmosphere. Free parking and pickup is available from the train station and central bus stand. Tasty restaurant and good service.
+}}
+* {{sleep
+| name=Hotel Malak Mahal | alt= | url= | email=hotelmalakmahal@yahoo.com
+| address=54, Near Jal Mahal, Amer Rd | lat=26.98095 | long=75.85066 | directions=
+| phone=+91 8890825040, +91 88908 25040 | tollfree=
+| checkin= | checkout= | price=Heritage Deluxe: ₹1,500 (double occupancy)/Negotiable; Heritage Suite: ₹2,000 (double occupancy)/Negotiable; both tariffs include taxes and breakfast
+| content=This hotel, which opened in 2012, has 45 rooms, an in-house restaurant and reserved parking spaces. It also provides free Wi-Fi, air-con rooms with attached washrooms and a nice guest service system. Their reservation phone number is covered 24/7.
+}}
+*{{sleep
+| name=Hotel Pearl Palace | url=http://www.hotelpearlpalace.com | email=reservation@hotelpearlpalace.com
+| address=51 Hathroi Fort, Hari Kishan Somani Marg, Ajmer Road |lat=26.9162 | long=75.7956 | directions=
+| phone=+91 141-2373700 | tollfree= | fax=
+| hours= | price=air-con rooms from ₹1,200
+| checkin= | checkout=
+| content=The place is designed as an art museum. Wonderful roof top patio restaurant. The owners are nice but the front desk clerk is very moody. They do not always honor reservations made from their website.
+}}
+* {{sleep | name=Hotel Ramsingh Palace | alt= | url=http://hotelramsinghpalace.com/ | email=info@hotelramsinghpalace.com | address=B-2, Hathi Babu Ka Bagh, Kanti Nagar | lat=26.9236 | long=75.7988 | directions= | phone=+91 141 4005191 (Mr. Mahendra Singh) | tollfree= | fax= | price=Deluxe room: ₹1,700-2,200; Super Deluxe room: ₹2,000-2,500; Family Suite: ₹2800-3800; Extra bed: ₹250-500 | checkin= | checkout=noon | content=Comfortable beds, each room comes with LCDTV with multiple channels. Walking distance to the train station and central bus stand. Airport/rail station/bus station pick up available, multi-cuisine restaurant.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep | name=Hotel Sangam | alt= | url=http://www.hotelsangamjaipur.com/ | email=hotelsangam@rediffmail.com | address=17 Motilal Atal Rd | lat=26.9210 | long=75.7979 | directions= | phone=+91 141 237179192 | tollfree= | fax= | price=₹1,000 for non-air-con room; air-con rooms starting at ₹1,500 | checkin= | checkout= | content=Good mattress, TV, restaurant, includes breakfast toast.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Hotel Shikha | alt= | url=https://www.hotelshikha.com | email=info@hotelshikha.com
+| address=R-14, Yudhishthir Marg, C-Scheme | lat=26.9061 | long=75.7971 | directions=2.3 km from railway station (10 minute drive), 2.8 km from Sindhi Camp Bus Stand (10 minute drive) and 10 km from Jaipur airport (25 minute drive)
+| phone=+91 141 4031212, +91 9582221212 | tollfree=
+| checkin=noon | checkout=noon | price=₹1899
+| lastedit=2016-02-26
+| content=The only hotel in Jaipur that is opposite to the deer park in c-scheme. Coffee & wine lounge in premises with Rock Pub and discotheque. Special offers on website.
+}}
+* {{sleep
+| name=Jaipur Inn | alt= | url=http://www.jaipurinn.com/ | email=info@jaipurinn.com
+| address=B-17, Shiv Marg, Bani Park | lat=26.928307 | long=75.798092 | directions=
+| phone=+91-141-2201121 | tollfree= | fax=
+| hours= | price=Standard Room (non-air-con): ₹1250; Deluxe Room: ₹1500; Super Deluxe Room: ₹2000; Luxury Room: ₹2950; Service Apartment (3 rooms): ₹5000
+| checkin=noon | checkout=noon
+| content=Hot water, air-con, TV, heater, and telephone in every room. The hotel also has a backup power generator and a lift. Nice rooftop bar with great views over the city. All room rates include rooftop Wi-Fi and free cancellation. They can also serve food. During low season (April/May/June), 50% discount if you stay 2 days or more.
+}}
+* {{sleep
+| name=Karni Niwas | alt= | url=http://www.hotelkarniniwas.com/ | email=enquiry@hotelkarniniwas.com
+| address=C-5 Motilal Atal Road | lat=26.9203 | long=75.7973 | directions=behind Neelam Hotel
+| phone=+91 141 2365433 | tollfree= | fax=
+| checkin= | checkout= | price=₹650-1,000
+| lastedit=2015-03-22
+| content=Good budget hotel. Very clean with hot water, quiet room. Restaurant, includes continental breakfast.
+}}
+* {{Sleep|name=Moustache Jaipur|url=https://moustachescapes.com/accommodation/Hostel/jaipur|address=Park House 7, Mirza Ismail Rd|lat=26.91958611458579|long=75.79778428274552|directions=1 km from the train station, follow station road and turn right onto Mirza Ismail Rd, after 5 blocks turn left|price=400 INR for a 12-bed dorm (no AC), private rooms and 4-bed AC rooms cost more|lastedit=2023-04-06|content=Recommended by many travellers, this hostel is the headquarters of the Moustache chain. The street food tour is recommended by many. Afterwards, you can relax in the rooftop restaurant and pool.}}
+[[File:Charmeur de serpents à Jaipur (2).JPG|thumbnail|Snake charmer]]
+*{{sleep
+| name=Krishna Palace | url=http://www.krishnapalace.com | email=info@krishnapalace.com
+| address=E-26, Durga Marg, Bani Park | lat=26.9280 | long=75.7861| directions=
+| phone=+91 141 2201395, +91 94 14311252 | tollfree= | fax=
+| hours= | price=Standard (non-air-con): ₹850 single/₹950 double; Deluxe air-con: ₹1350 single/₹1450 double; Superior air-con: ₹1500 single/₹1750 double
+| checkin= | checkout=
+| content=Heritage property which looks like a palace. Nice garden, quiet and very clean. Traditional-style spacious rooms with private bath and hot shower. 24-hr service. Comfortable beds, each room comes with TV with all channels. Rooftop and garden restaurant available. Walking distance to the train station. Managed by a friendly family. Very quiet and relaxing neighbourhood surrounded by greenery. Pickup service from the train and central bus station is free of charge.
+}}
+* {{sleep
+| name=Moon Light Palace | alt= | url=http://www.hotelmoonlightpalace.com/ | email=hotelmoonlightpalace@gmail.com
+| address=S-34, Shanti Nagar, Near Labour Court | lat=26.9127 | long=75.7781 | directions=opp. NBC
+| phone=+91 141-2450753, +91 141 6508059 | tollfree= | fax=
+| checkin= | checkout= | price=From ₹2,100/day
+| lastedit=2015-03-21
+| content=It's clean with solid Wi-Fi. Free pick up from station. Restaurant has a wide range of food.
+}}
+* {{sleep
+| name=Pink City Guest House | alt= | url= | email=
+| address=18 Motilal Atal Rd | lat=26.9209 | long=75.7973 | directions=
+| phone=+91 141-5106184 | tollfree=
+| checkin= | checkout= | price=
+| content=Clean rooms and good value with reliable hot water, TV and Wi-Fi - just ask the guy at the reception. Steps away from bus station and few min walk from old town and/or rail station. Five stores down the road south on that side of the street is an amazing vegetarian restaurant Mohal's which does great cheapish food. Make sure you get one of the rooms facing the quiet backstreet. The hotel lacks its own website, and current tariffs seem to be impossible to find online. As of 2012 or so, they charged ₹400-700 for a double room, with off season rates of ₹250 for a very basic room without attached bathroom.
+}}
+*{{sleep | name=Satkar Hotel | url=http://satkarhotel.com | email= | address=187, Barodia Scheme, Banipark | lat=26.9238 | long=75.7905 | directions=Near railway station and bus stand | phone=+91 94 14255755,+91 14 12202020 | tollfree= | fax= | hours= | price=A/C Single: ₹900; A/C Double: ₹1,250 | checkin=11AM | checkout=noon | content=Family run budget hotel, free pick up from railway station, bus stand, free Wi-Fi. Air-con and non-air-con rooms with attached bathrooms and TV. Hot shower, food, travel desk, laundry, 5 min walk from railway station. Not especially clean, ceiling fan noisy. Laundry is available for a charge. Walking distance to the bus station in a seedy neighbourhood.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep | name=Sunder Palace Guest House | alt= | url=http://www.sunderpalace.com | email=sunderpalace@hotmail.com | address=No. 46, Sanjay Marg | lat=26.9174 | long=75.7952 | directions=near Hathroi Fort | phone=+91 141 2360178 | tollfree= | fax= | price=Starting at ₹1,450 for air-con double room | checkin= | checkout= | content=Clean rooms, great service, convenient location, a rooftop restaurant, a lovely garden area and a terrace. Tiled double room with cable TV, big bathroom with hot water and a Persian carpet area with a small table where you can sip tea and read. Internet available, but there was a charge for this service a few years ago, so enquire.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Siyash Luxury Girls PG | alt= | url=https://www.siyashgroup.in | email=contact@siyashgroup.in
+| address=103/87, Sector-10, Pratap Nagar, Jaipur, 302033 | lat= | long= | directions=Near Kumbha Marg
+| phone=+91 9829658011 | tollfree=
+| checkin=11:00 AM | checkout=11:00 AM (Next Day) | price=₹750 Single Room, ₹550 Classic Double Room (one person), ₹600 Spacious Double Room (one person), ₹550 Triple Stay Room (one person)
+| lastedit=2025-08-16
+| content=Siyash Luxury Girls PG, Jaipur – A secure and comfortable paying guest accommodation only for women. Rooms are furnished with air-conditioning, wardrobes, and study spaces. Facilities include home-style meals, Wi-Fi, 24/7 access to washing machines, housekeeping, and round-the-clock security with CCTV. Conveniently located near Kumbha Marg, which connects to the rest of the city, it is a practical option for students, working professionals, and female travellers looking for a homely stay in Jaipur.
+}}
+
+===Mid-range===
+* {{sleep | name=Anuraag Villa | alt= | url=http://www.anuraagvilla.com/index.htm | email=info@anuraagvilla.com | address=D-249, Near Collectorate Circle | lat=26.9274 | long=75.7892 | directions= | phone=+91-141-2201679 | tollfree= | fax=+91-141-4025096 | hours= | price=Starting at ₹1,650 for air-con doubles; ₹2,050 for double with garden view | checkin= | checkout= | content=3-star hotel 15 min by rickshaw from the city centre. Peaceful place to relax with clean, comfortable rooms and free Wi-Fi Onsite restaurant offers very good vegetarian options Rajasthani style.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Arya Niwas | url=http://www.hotelaryaniwas.com/ | email=tarun@aryaniwas.com
+| address=Sansar Chandra Rd |lat=26.9217 | long=75.8046 | directions=behind Amber Towers
+| phone=+91 141 237 2456, +91 141 237 1773, +91 141 510 6010 | tollfree= | fax=+91 141 236 1871
+| hours= | price=Starting at ₹1,445 for an air-con double room, taxes not included. Buffet breakfast: ₹190 per person every day; buffet dinner, available only on weekends: ₹225/person.
+| checkin= | checkout=
+| content= A feudal lord's mansion converted into a hotel with the ambience of a stately home. Centrally located, family managed, cafeteria serving decent vegetarian food and a garden to relax in during the evenings.
+}}
+* {{sleep | name=Colonel's Homestead Jaipur | url=http://www.colonelsbnb.com | email=colonelshomesteadjaipur@gmail.com | address=10 & 11 Cosmo Colony, Ram Marg, Amrapali Rd, Vaishali Nagar | lat=26.84444 | long=75.74722 | directions=near Vaibav Inox Multiplex | phone=+91 99 8379 6656 | tollfree= | fax= | hours= | price=₹1,500/night for a double room; all rooms are air conditioned | checkin=noon | checkout=noon | content=Run by a retired army colonel and his wife, who hails from a royal family of Rajasthan, a peaceful place to stay adjoining 50 acres of bird-filled nature. Home-cooked meals available, and good advice on attractions and shopping.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Hotel Classic Holidays | alt= | url=http://www.hotelclassicholidays.com | email=hotelclassicholidays@gmail.com
+| address=A-79, Shyam Nagar, Sodala, Ajmer Rd | lat=26.8912 | long=75.7663 | directions=
+| phone=+91 141 229 3890 | tollfree= | fax=+91 141 229 3999
+| price=Starting at ₹1200/night for double rooms | checkin= | checkout=
+| content=In a residential area with peaceful, clean, green surroundings.
+}}
+* {{sleep
+| name=Hotel Mandakini Castle |alt=| url= | email=
+| address=Sansar Chandra Rd | lat=26.9225 | long=75.8047 | directions=
+| phone=+91 141 2371779 | tollfree= | fax=
+| checkin= | checkout=
+| price=Double room prices as of June 2012 were ₹1,990-3,390 plus taxes. Breakfast included.
+|lastedit=2016-07-24| content=3-star hotel. 12 superior rooms and 26 suites. All are fitted with a private bath with hot & cold water, cable/sat TV, and broadband internet connection. The travel desk, 50-capacity conference area, complimentary transfer services. It is not easy to find current room rates, but the hotel gets mixed reviews from guests.
+| hours= }}
+[[File:Jaipur Fort Roofview.JPG|thumbnail|View from the roof of the Amber Fort]]
+* {{sleep
+| name=Hotel Meghniwas | alt= | url=http://www.meghniwas.com/ | email=email@meghniwas.com
+| address=C-9, Sawai Jai Singh Highway, Bani Park | lat=26.9299 | long=75.7881 | directions=
+| phone=+91 141 2202034 | tollfree= | fax=
+| price=Doubles starting at ₹3,800 | checkin= | checkout=
+| content=It also has a garden and a swimming pool, which is free for guests and open to non-guests for a charge.
+}}
+* {{sleep
+| name=Hotel Sarang Palace | alt= | url=http://www.hotelsarangpalace.com | email=reservation@hotelsarangpalace.com
+| address=A- 40, Subhash Nagar Rd, Near Peetal Factory | lat=26.9373 | long=75.7965 | directions=
+| phone=+91 141 2281199 | tollfree= | fax=
+| price=Starting at ₹1,650 for doubles without breakfast and ₹1,950 including breakfast| checkin= | checkout=
+| content=3-star heritage hotel, offers free pick up from train and bus station.
+}}
+* {{sleep
+| name=Loharu House | alt= | url= | email=
+| address=Civil Lines | lat=26.9063 | long=75.7833 | directions=
+| phone=+91 141 222 5251, +91 141 222 5945 | tollfree= | fax=
+| checkin= | checkout= | price=Doubles ₹4,580-5,150/night including tax and "sumptuous meals"
+| lastedit=2015-03-22
+| content=This property belongs to the Royal Family of Loharu and they rent out a few rooms. The place is quaint and beautiful and the rooms are well appointed. The service also has the touch of personal care and warmth. A plus side is the cooks are excellent and put together some fine dinners.
+}}
+* {{sleep
+| name=Milestone 251 | alt= | url=http://www.milestone251.com/ | email=reservations@milestone251.com
+| address=Near Collectorate Circle, D-251, Devi Marg, Bani Park |lat=26.9268 | long=75.7898| directions=
+| phone=+91 96107 1000 | tollfree= | fax=
+| price=Double rooms start at ₹2,100 | checkin= | checkout=
+| content=Near the railway station in Bani Park area.
+}}
+* {{sleep
+| name=Sumati Villa | alt= | url= | email=
+| address=7, Shubham Enclave, Jamnalal Bajaj Marg | lat=26.9065 | long=75.7962 | directions=near Civil Line Crossing
+| phone=+91 141 5140965,+91 141 5125176, +91 98 29055772 | tollfree= | fax=
+| hours= | price=₹1,500-3,500
+| lastedit=2015-03-22
+| content=A budget guest house.
+}}
+* {{sleep
+| name=Umaid Bhawan | alt= | url=http://www.umaidbhawan.com | email=reservation@umaidbhawan.com
+| address=D1-2A, Behari Marg, Bani Park | lat=26.9280 | long=75.7925| directions=
+| phone=+91 141 2206426 | tollfree= | fax=+91 141 2207445
+| price=Doubles start at ₹2,199 | checkin= | checkout=
+| content=A nicely restored heritage hotel with clean, comfortable rooms, many with balconies. Beautifully decorated, it looks like a mini-palace. It has a roof-top restaurant with views of the rising sun in the morning and the setting sun in the evening. The swimming pool is on the ground floor, and it's cold in the off-season. The friendly and helpful staff will arrange airport/train station pickup. Great value, a great place.
+}}
+* {{sleep
+| name=Umaid Mahal | alt= | url=http://www.umaidmahal.com | email=
+| address=C-20 / B-2, Bihari Marg, Sawai Jai Singh Highway, | lat=26.9279 | long=75.7891 | directions= Opp. Lane of K.P. Automotives, Bani Park
+| phone=+91 141 220 1952 | tollfree= | fax=
+| price=Doubles start at ₹2,199 | checkin= | checkout=
+| content=A very nice heritage house hotel with 3-star facilities and also offers free pick up from train and bus station.
+}}
+* {{sleep
+| name=Pride Amber Vilas | alt= | url=http://www.pridehotel.com/jaipur/pride-amber-vilas-jaipur/overview/ | email=centralreservations@pridehotel.com
+| address=  | lat= | long= | directions=Tonk Road
+| phone=+91-141-2777077 | tollfree= | fax=
+| checkin= | checkout= | price=₹4,000
+| lastedit=2017-01-12
+| content=
+}}
+* {{sleep | name=White Mushroom V Inn Jaipur | alt= | url=http://www.whitemushroomholidays.com/jaipur/ | email=customercare@whitemushroomholidays.com | address=I - 7 C2, Banipark | phone=+91 7827824444 | tollfree= | fax= | price=Standard Executive Room start at ₹2,000 | checkin= | checkout= | content=
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Mosaics Guest House | alt= | url=http://www.mosaicsguesthouse.com/ | email=mosaicsguest.house@gmail.com
+| address= Siyaram ki Doongri, '''Amber''' | lat=26.9883 | long=75.8703 | directions=
+| phone=+91-141-2530031, +91-9950457218 | tollfree= | fax=
+| checkin= | checkout= | price=₹3800 double, ₹3300 single
+| lastedit=2017-12-26
+| content=
+}}
+
+===Splurge===
+[[File:Monkey, Raj Vilas.jpg|thumbnail|Local fauna visiting the Rajvilas Palace]]
+Jaipur has an excellent selection of expensive places to be treated like a maharaja for a day or two, most of which are often booked a year in advance. Though the list is endless, a few of them are:
+
+* {{sleep
+| name=Fairfield by Marriott Jaipur | alt= | url=https://www.marriott.com/hotels/travel/jaibp-fairfield-jaipur | email=
+| address=Jai Singh Hwy, Bani Park | lat=26.9226 | long=75.7941 | directions=
+| phone=+91 141 4151000 | tollfree=
+| checkin=3PM | checkout=noon | price=₹4,560 per night
+| lastedit=2026-08-01
+| content=
+}}
+* {{sleep
+| name=Fairfield by Marriott Jaipur Tonk Road | alt= | url=https://www.marriott.com/hotels/travel/jaifi-fairfield-jaipur-tonk-road | email=
+| address=Haldighati Gate, Sector 8/B, Tonk Rd | lat=26.80336 | long=75.80949 | directions=opposite Pratap Plaza
+| phone=+91 141 4835340 | tollfree=
+| checkin=3PM | checkout=noon | price=₹4,227 per night
+| lastedit=2026-08-01
+| content=
+}}
+* {{sleep
+| name=Four Points by Sheraton Jaipur, City Square | alt= | url=https://www.marriott.com/hotels/travel/jaifp-four-points-jaipur-city-square | email=
+| address=City Square, Vasundhara Colony, Tonk Rd | lat=26.864813 | long=75.795884 | directions=
+| phone=+91 141 7104606 | tollfree=
+| checkin=2PM | checkout=noon | price=₹4,038 per night
+| wikidata=Q111401855
+| lastedit=2026-08-01
+| content=
+}}
+* {{sleep
+| name=Hilton Jaipur | alt= | url=https://www.hilton.com/en/hotels/jaighhi-hilton-jaipur/ | email=info.jaipur@hilton.com
+| address= | lat=26.901014 | long=75.783789 | directions=
+| phone= | tollfree=
+| checkin= | checkout= | price=
+| wikidata=Q72278577
+| lastedit=2026-03-29
+| content=
+}}
+* {{sleep
+| name=Holiday Inn Jaipur City Centre | alt= | url= | email=
+| address= | lat=26.902840 | long=75.792240 | directions=
+| phone= | tollfree=
+| checkin= | checkout= | price=
+| wikidata=Q111401927
+| lastedit=2026-03-29
+| content=
+}}
+* {{sleep
+| name=ITC Rajputana, A Luxury Collection Hotel | alt= | url=https://www.marriott.com/hotels/travel/jailc-itc-rajputana-a-luxury-collection-hotel-jaipur | email=
+| address=Palace Rd | lat=26.919230 | long=75.791730 | directions=
+| phone=+91 180 04196444 | tollfree=
+| checkin=3PM | checkout=noon | price=₹13,775 per night
+| wikidata=Q112002820
+| lastedit=2026-08-01
+| content=A luxury hotel at a walking distance from Jaipur station.
+}}
+* {{sleep
+| name=Jaipur Marriott Hotel | alt= | url=https://www.marriott.com/hotels/travel/jaimc-jaipur-marriott-hotel | email=
+| address=Ashram Marg, Jawahar Circle | lat=26.842270 | long=75.796720 | directions=
+| phone=+91 141 4567777 | tollfree=
+| checkin=3PM | checkout=noon | price=₹7,599 per night
+| wikidata=Q111401849
+| lastedit=2026-08-01
+| content=
+}}
+* {{sleep
+| name=Le Méridien Jaipur Resort & Spa | alt= | url=https://www.marriott.com/hotels/travel/jaimd-le-meridien-jaipur-resort-and-spa | email=
+| address=Number 1, RIICO, Kukas | lat=27.032130 | long=75.888560 | directions=
+| phone=+91 142 6403333 | tollfree=
+| checkin=3PM | checkout=noon | price=₹11,399 per night
+| wikidata=Q111401955
+| lastedit=2026-08-01
+| content=
+}}
+* {{sleep
+| name=Lohagarh Fort Resort Jaipur | alt= | url=http://lohagarhfortresort.in/ | email=sales@lohagarhfortresort.com
+| address=Kachera Wala, Kukas (NH-8) | lat=27.079880 | long=75.890720 | directions=Via Delhi-Jaipur National Highway
+| phone= | tollfree=0800 3395964
+| checkin= | checkout= | price=From ₹5,787; Airport shuttle fee: ₹2,500 per vehicle (round trip)
+| wikidata=Q111401961
+| lastedit=2026-03-07
+| content=13 acres of green lush mountain area in Kukas, a 50-minute drive from Jaipur. Cottages with private pool, luxury tents with hot tub, luxury suite with hot tub. Apart from accommodation they offer spa & massage and their pool is one of the biggest in the city. They also have in-house restaurant.
+}}
+*{{sleep | name=Naila Bagh Palace | url=http://www.nailabaghpalace.com | email=reservation@nailabaghpalace.com | address=Moti Doongari Road | lat=26.9066 | long=75.8229 | directions=Landmark | phone=+91 141 260 7492 | tollfree= | fax= | hours= | price=From ₹4,200 including breakfast, taxes excluded | checkin=noon | checkout=noon | content=Heritage home built in 1872 by the Prime Minister of Jaipur (Late Thakur Fateh Singh ji of Naila), now owned and managed by his 7th-generation descendants. It is surrounded with sprawling gardens and open spaces on all sides; the large front courtyard provides ample seating space for our visitors along with providing a calm and serine ambience. One of Jaipur's oldest heritage buildings and home the erstwhile Prime Minister, Thakur Fateh Singh Ji. Surrounded with gardens and open spaces on all sides, large front courtyard provides ample seating, antique chandeliers, original frescos, colonial furniture and a heritage of family history on display. Swimming pool, modest gym, Wi-Fi in some areas.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=Oberoi Rajvilas Palace Hotel |alt=| url=http://www.oberoirajvilas.com/ | email=gm@oberoi-rajvilas.com
+| address=Goner Rd | lat=26.877 | long=75.884 | directions=
+| phone=+91 141 268 0101 | tollfree= | fax=+91 141 268 0202
+| checkin=2PM | checkout=noon
+| price=Room prices: from ₹22,000 for a double room up to ₹500,000-750,000 for a villa with private pool. Breakfast & taxes excluded.
+|lastedit=2016-07-24| content=If you have money to blow and you want to stay in the lap of luxury, this is the place for you. The only problem is that it is nearly impossible to get a booking.
+| hours=
+}}
+* {{sleep
+| name=Radisson Blu Jaipur | alt= | url= | email=
+| address= | lat=26.842499 | long=75.793740 | directions=
+| phone= | tollfree=
+| checkin= | checkout= | price=
+| wikidata=Q111401852
+| lastedit=2026-03-29
+| content=
+}}
+* {{sleep
+| name=Royal Quest Resorts | alt= | url=https://www.royalquestresorts.com/ | email=
+| address=NH-8, Kukas, Village Kacherawala | lat= | long= | directions=
+| phone=+91 9999625509 | tollfree=
+| checkin= | checkout= | price=
+| lastedit=2020-02-09
+| content=5-star resort.
+}}
+* {{sleep | name=Taj Rambagh Palace Hotel | alt= | url=http://www.tajhotels.com/Luxury/Grand-Palaces-And-Iconic-Hotels/Rambagh-Palace-Jaipur/Overview.html | email= | address= | lat=26.896111 | long=75.808333 | directions= | phone= | tollfree= | checkin= | checkout= | price=₹19,000-128,000. Breakfast ₹2,000 additional. Rate includes Wi-Fi | wikipedia=Rambagh Palace, Jaipur | image=Rambagh Palace hotel Jaipur lobby courtyard.jpg | wikidata=Q7289168 | lastedit=2026-03-07 | content=A former palace and an excellent place to stay.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep | name=The Trident Jaipur | alt= | url=http://www.tridenthotels.com/jaipur/index.asp | email= | address=Amber Fort Rd | lat=26.956900 | long=75.843130 | directions=opp Jal Mahal | phone=+91 141 267 0101 | tollfree= | checkin=2PM | checkout=noon | price=Advance purchase rates starting at ₹5,000; otherwise, starting at ₹25,500; ₹21,000 for breakfast | wikidata=Q111401938 | lastedit=2026-03-07 | content=Surprisingly intimate low-rise hotel built like a glittering white Mughal palace, renovated and well maintained. Small pool. It's worth it to pay extra for a lake view room.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{sleep
+| name=The Fern Jaipur, Series by Marriott | alt= | url=https://www.marriott.com/hotels/travel/jaife-the-fern-jaipur-series | email=
+| address=3, Airport Plaza, Tonk Rd | lat=26.843527 | long=75.794099 | directions=
+| phone=+91 141 4121212 | tollfree=
+| checkin=3PM | checkout=noon | price=₹3,325 per night
+| lastedit=2026-08-01
+| content=
+}}
+
+==Stay safe==
+
+Beyond the standard dangers of travelling in India (thieves, hustlers, touts, questionable [[drinking water]]), Jaipur has developed its own set of unique scams.
+
+===The gem scam===
+You may be approached by a local, sometimes youths on motorbikes, who claim that Westerners are unwilling to engage with the Indian people.
+"Why don't tourists want to talk to me?" or "I am a student, I want to learn about your culture" is a common opener. They may also try to make you feel guilty by claiming "It is Indian culture to be help." If you engage them, the scam artist will invite the visitor to drink tea. Frequently, the tourist will only be told of the gem stones the next day or after dinner. Usually it is some sort of tax problem. The unwitting mark is then sold fake stones for resale in his/her home country. Even if stones are posted in front of your eyes, you are more likely to see Elvis than the gems again. As a general rule, do not accept tea from strangers, but in addition be wary of any who invite you to talk in secluded areas. The easiest is a simple and polite refusal of any offer, even if just a drink and chat.
+
+If you are a Westerner and a person outside your hotel bumps into you, then it's likely the person is trying to pickpocket you. There have been reports of smugglers trying to entice foreigners to assist in smuggling items. Under no circumstances accept: smuggling is a serious offence.
+
+===Hospitals===
+* {{listing
+| name=CKS Hospital | alt= | url=https://ckshospitals.com/ | email=
+| address=F 98 A, Road Number 6, Sikar Road, VKI | lat= | long= | directions=
+| phone=+91 141-3313233 | tollfree=
+| hours=24 Hours | price=
+| content=CKS Hospital is a trusted multi-specialty hospital, open 24 hours for emergency cases.
+}}
+* {{listing
+| name=Sawai Man Singh Hospital | alt= | url=http://medicaleducation.rajasthan.gov.in/jaipur/index.asp | email=
+| address= | lat=26.905641 | long=75.815549 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Sawai Man Singh Hospital | wikidata=Q7428547
+| lastedit=2026-03-07
+| content=
+}}
+
+==Go next==
+[[File:City Blue Ramparts2.JPG|thumbnail|The Blue City of Jodhpur]]If you are booking train tickets out of Jaipur, make sure to ask for '''Tatkal''' tickets at the reservation office, as tickets to just about everywhere sell out weeks in advance. Tatkal (last minute) tickets only open for sale the day before the train leaves, and are not always offered voluntarily by the staff, who will simply tell you the train is full.
+
+* '''[[Abhaneri]]''' &mdash; you can arrange transport to this village, which contains an impressive ancient stepwell and a beautiful 9th-century temple
+* '''[[Bikaner]]''' &mdash; a city in the [[Thar Desert]]; though less visited than [[Jaisalmer]], it is home to several important sites such as Bikaner Fort (Junagarh Fort), Laxmi Niwas Palace and Shivbari Temple
+* '''[[Bhandarej]]''' &mdash; a little-known town 62 km from Jaipur off the Jaipur-Agra Highway, which dates from the times of the Mahabharata and features 11th-century monuments and temples
+* '''[[Jaisalmer]]''' &mdash; the Golden City in the [[Thar Desert]]
+* '''[[Jodhpur]]''' &mdash;  the stunning Blue City, with its awe-inspiring Mehrangarh Fort
+* '''[[Udaipur]]''' &mdash; train #2965, Gwalior Udaipur Superfast Express (via Agra), is the best option for this beautiful City of Lakes
+
+{{IsPartOf|Jaipur Division}}
+{{guidecity}}
+{{geo|26.91595|75.82038|zoom=15}}
